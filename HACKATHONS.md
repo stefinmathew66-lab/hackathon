@@ -12,15 +12,15 @@
 | **Devpost** | QNX Global Hackathon | 🌐 Online | $50,000 | [Apply / View](https://qnx.devpost.com/) |
 | **Devpost** | Deck the Pixels | 🌐 Online | $25,000 | [Apply / View](https://deckthepixels.devpost.com/) |
 | **Devpost** | Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 | 🌐 Online | $25,000 | [Apply / View](https://cloud9.devpost.com/) |
-| **Devpost** | AWS MSP AI Hackathon | 🌐 Online | $64,000 | [Apply / View](https://aws-agentic-msp.devpost.com/) |
 | **Devpost** | Arbiter Hacks V1 | 🌐 Online | $7,800 | [Apply / View](https://arbiter-hacks-v1.devpost.com/) |
+| **Devpost** | AWS MSP AI Hackathon | 🌐 Online | $64,000 | [Apply / View](https://aws-agentic-msp.devpost.com/) |
 | **Devpost** | Build with AI - PICO Space Program | 🌐 Online | $50,000 | [Apply / View](https://pico-space-program.devpost.com/) |
 | **Devpost** | Learn AR with SPECS | 🌐 Online | $2,500 | [Apply / View](https://learn-specs.devpost.com/) |
 | **Devpost** | Relate by Neo4j Hackathon | 🌐 Online | $0 | [Apply / View](https://relate.devpost.com/) |
 | **Devpost** | Code for Humanity | 🌐 Online | $0 | [Apply / View](https://code-for-humanity.devpost.com/) |
+| **Devpost** | SLAY HACKS | 🌐 Online | $4,500 | [Apply / View](https://slayy-hacks.devpost.com/) |
 | **Devpost** | Build Your First AI App | 🌐 Online | $0 | [Apply / View](https://build-your-first-ai-app.devpost.com/) |
 | **Devpost** | GenHacks | 🌐 Online | $CAD 1,050 | [Apply / View](https://genhacks-open.devpost.com/) |
-| **Devpost** | SLAY HACKS | 🌐 Online | $4,500 | [Apply / View](https://slayy-hacks.devpost.com/) |
 | **Devpost** | STEM2Connect AI Hackathon | 🌐 Online | $0 | [Apply / View](https://stem2connect-online-hackathon.devpost.com/) |
 | **MLH** | DEV | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://dev.to/?utm_source=mlh&utm_medium=referral&utm_content=DEV) |
 | **MLH** | HackPrix Season 3 | 🌐 Online 🇮🇳 | Sponsor Bounties, Swag & Hardware | [Apply / View](https://s3.hackprix.tech/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackPrix+Season+3) |
@@ -102,33 +102,33 @@
 | **Devfolio** | Diversion 2k27 | IEM Gurukul Building, EP Block, Sector V, Bidhannagar, Kolkata, West Bengal, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/diversion2k27) |
 | **Devfolio** | ECLIPSE 7.0 | Thapar Institute of Engineering & Technology, Bhadson Road, Patiala, Punjab, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/eclipse) |
 | **Devfolio** | Touch Some Grass | Chennai, Tamil Nadu, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/touch-some-grass) |
+| **Unstop** | BuildWithBold India 2026 - National Hackathon | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178) |
+| **Unstop** | NullOrigin: Beyond the Earth CTF - CyberHX International Space Cybersecurity Challenge 2027 | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/nullorigin-beyond-the-earth-ctf-cyberhx-international-space-cybersecurity-challenge-2027-cyber-hx-1832268) |
 | **Unstop** | Craft N Code (Punjab) | 🌐 Online 🇮🇳 | ₹50,000 | [Apply / View](https://unstop.com/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394) |
 | **Unstop** | Craft N Code (Bihar) | 🌐 Online 🇮🇳 | ₹50,000 | [Apply / View](https://unstop.com/hackathons/craft-n-code-bihar-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1831393) |
 | **Unstop** | Craft N Code (Andhra Pradesh) | 🌐 Online 🇮🇳 | ₹50,000 | [Apply / View](https://unstop.com/hackathons/craft-n-code-andhra-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831381) |
 | **Unstop** | Craft N Code (Jharkhand) | 🌐 Online 🇮🇳 | ₹50,000 | [Apply / View](https://unstop.com/hackathons/craft-n-code-jharkhand-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1831390) |
 | **Unstop** | Craft N Code (Madhya Pradesh) | 🌐 Online 🇮🇳 | ₹50,000 | [Apply / View](https://unstop.com/hackathons/craft-n-code-madhya-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831389) |
+| **Unstop** | CodeHive Coding Night | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/codehive-rivalry-night-code-hive-1830429) |
 | **Unstop** | CodeAtScale - National Hackathon | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/codeatscale-national-hackathon-hackwithpune-1830705) |
 | **Unstop** | DSA WAR | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/dsa-war-gla-university-glau-uttar-pradesh-1831784) |
 | **Unstop** | ActTrident AI Hackathon 2026 | 🌐 Online 🇮🇳 | ₹30,000 | [Apply / View](https://unstop.com/hackathons/acttrident-ai-hackathon-2026-trident-shield-2026-acttrident-1830923) |
 | **Unstop** | Infriqa Design. Build. Operate. Challenge | 🌐 Online 🇮🇳 | ₹5,000 | [Apply / View](https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467) |
-| **Unstop** | CodeHive Coding Night | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/codehive-rivalry-night-code-hive-1830429) |
-| **Unstop** | Novatrix 2026 | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/novatrix-2026-altairx-tech-1829639) |
-| **Unstop** | Imagine the Impossible: The Game Design Challenge  | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/imagine-the-impossible-the-game-design-challenge-kalindi-college-kc-university-of-delhi-du-delhi-1826953) |
-| **Unstop** | Online Coding Challenge | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/online-coding-challenge-rastrakavi-ramdhari-singh-dinkar-college-of-engineeringrrsdce-begusarai-1828749) |
-| **Unstop** | Utopia Stock Exchange | ICFAI Business School (IBS), Pune 🇮🇳 | ₹10,000 | [Apply / View](https://unstop.com/hackathons/utopia-stock-exchange-icfai-business-school-ibs-pune-1827808) |
-| **Unstop** | 404 Not Found:Hackathon edition  | 404 Afterhours 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/404-not-foundhackathon-edition-404-afterhours-1828118) |
-| **Unstop** | Craft N Code (Rajasthan) | International Institute of Information Technology (IIIT), Bhubaneswar 🇮🇳 | ₹50,000 | [Apply / View](https://unstop.com/hackathons/craft-n-code-rajasthan-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1730314) |
 | **Unstop** | InteractUp Nexus National Hackathon | 🌐 Online 🇮🇳 | ₹50,000 | [Apply / View](https://unstop.com/hackathons/interactup-nexus-national-hackathon-interactup-1828645) |
 | **Unstop** | Tech Eximius 3.0 | Tech Circle 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/tech-eximius-30-tech-circle-1829321) |
 | **Unstop** | Dry Run: DSA Challenge | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/dry-run-dsa-challenge-ibs-hyderabad-1829921) |
+| **Unstop** | NOVATRIX 2026 - Open Innovation Hackathon | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/novatrix-2026-altairx-tech-1829639) |
 | **Unstop** | AI Agent Development & Enhancement Hackathon | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/ai-agent-development-enhancement-hackathon-proton-solutions-1829674) |
 | **Unstop** | PromptWars x NEXORA  | 🌐 Online 🇮🇳 | ₹15,000 | [Apply / View](https://unstop.com/hackathons/promptwars-x-nexora-promptwars-x-nexora-nexora-navyug-1817824) |
-| **Unstop** | HackxCraft – A 6 hour coding challenge | LNCT Group of Colleges, Bhopal, Madhya Pradesh 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/hackxcraft-6-house-house-based-coding-challenge-e-summit26-lnct-group-of-colleges-bhopal-madhya-pradesh-1825414) |
+| **Unstop** | Online Coding Challenge | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/online-coding-challenge-rastrakavi-ramdhari-singh-dinkar-college-of-engineeringrrsdce-begusarai-1828749) |
+| **Unstop** | Utopia Stock Exchange | ICFAI Business School (IBS), Pune 🇮🇳 | ₹10,000 | [Apply / View](https://unstop.com/hackathons/utopia-stock-exchange-icfai-business-school-ibs-pune-1827808) |
+| **Unstop** | Codathon | Institute of chemical technology, Mumbai 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/codathon-vortex-140-institute-of-chemical-technology-mumbai-1800622) |
+| **Unstop** | 404 Not Found:Hackathon edition  | 404 Afterhours 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/404-not-foundhackathon-edition-404-afterhours-1828118) |
+| **Unstop** | Craft N Code (Rajasthan) | International Institute of Information Technology (IIIT), Bhubaneswar 🇮🇳 | ₹50,000 | [Apply / View](https://unstop.com/hackathons/craft-n-code-rajasthan-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1730314) |
+| **Unstop** | Fourth Wall'26 | Vellore Institute of Technology (VIT), Chennai 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/fourth-wall27-vellore-institute-of-technology-vit-chennai-1823779) |
+| **Unstop** | Imagine the Impossible: The Game Design Challenge  | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/imagine-the-impossible-the-game-design-challenge-kalindi-college-kc-university-of-delhi-du-delhi-1826953) |
+| **Unstop** | HackxCraft – A 6 hour coding challenge | LNCT Group of Colleges, Bhopal, Madhya Pradesh 🇮🇳 | ₹20,000 | [Apply / View](https://unstop.com/hackathons/hackxcraft-6-house-house-based-coding-challenge-e-summit26-lnct-group-of-colleges-bhopal-madhya-pradesh-1825414) |
 | **Unstop** | Protocol Zero: Boot - Hack - CTF | Centre for Cybersecurity, Trust and Reliability, IIT Madras (CyStar) 🇮🇳 | ₹250,000 | [Apply / View](https://unstop.com/hackathons/protocol-zero-boot-hack-ctf-centre-for-cybersecurity-trust-and-reliability-iit-madras-cystar-1798676) |
 | **Unstop** | Hackday Dec | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/hackday-dec-trishulx-1828678) |
 | **Unstop** | Agentic AI Hackathon 2026 | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/agentic-ai-hackathon-2026-proton-solutions-1828890) |
 | **Unstop** | UNIVION: CHRONOS DE NOVO | SIEEDS 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/univion-chronos-de-novo-sieeds-1826867) |
-| **Unstop** | Snow Code | 🌐 Online 🇮🇳 | ₹3,000 | [Apply / View](https://unstop.com/hackathons/snow-code-stampers-1828497) |
-| **Unstop** | Hack for Good: Open Innovation Hackathon | ICFAI Business School (IBS), Hyderabad 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/hack-for-good-open-innovation-hackathon-ibs-hyderabad-1828382) |
-| **Unstop** | CodePulse 48 - National Hackathon | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/codepulse-48-national-hackathon-wecodecoders-1827866) |
-| **Unstop** | Finance Next Hackathon 2026 | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/finance-next-hackathon-2026-proton-solutions-1827472) |
