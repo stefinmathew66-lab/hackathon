@@ -1,6 +1,6 @@
 # 🚀 Latest Hackathons (India & Global Online)
 
-*Total Opportunities Found: 131*
+*Total Opportunities Found: 130*
 
 | Platform | Hackathon Title | Location / Mode | Prize Pool | Direct Apply Link |
 |---|---|---|---|---|
@@ -8,20 +8,20 @@
 | **Devpost** | Open Agentic Web Challenge | 🌐 Online | $10,000 | [Apply / View](https://cognizant-agenticweb.devpost.com/) |
 | **Devpost** | Twilio Voice AI Hackathon | 🌐 Online | $30,000 | [Apply / View](https://twilio.devpost.com/) |
 | **Devpost** | Cloud9 x JetBrains: Sky's The Limit Hackathon 2026 | 🌐 Online | $25,000 | [Apply / View](https://cloud9.devpost.com/) |
-| **Devpost** | Cosmo Hacks 2026 | 🌐 Online | $700 | [Apply / View](https://cosmohacks.devpost.com/) |
+| **Devpost** | Cosmo Hacks 2026 | 🌐 Online | $1,700 | [Apply / View](https://cosmohacks.devpost.com/) |
 | **Devpost** | Build with AI - PICO Space Program | 🌐 Online | $65,000 | [Apply / View](https://pico-space-program.devpost.com/) |
+| **Devpost** | ForgeHacks December 2026 | 🌐 Online | $33,001 | [Apply / View](https://forgehacks-december-2026.devpost.com/) |
 | **Devpost** | GenHacks | 🌐 Online | $CAD 1,050 | [Apply / View](https://genhacks-open.devpost.com/) |
-| **Devpost** | ForgeHacks December 2026 | 🌐 Online | $30,901 | [Apply / View](https://forgehacks-december-2026.devpost.com/) |
 | **Devpost** | SLAY HACKS | 🌐 Online | $4,500 | [Apply / View](https://slayy-hacks.devpost.com/) |
+| **Devpost** | Nebius AI Builder Hackathon | 🌐 Online | $50,000 | [Apply / View](https://nebiusaibuilderhackathon.devpost.com/) |
 | **Devpost** | Code for Humanity | 🌐 Online | $0 | [Apply / View](https://code-for-humanity.devpost.com/) |
 | **Devpost** | Zyrelyx Global AI Hackathon | 🌐 Online | $15,000 | [Apply / View](https://zyrelyx-global-ai-hackathon.devpost.com/) |
-| **Devpost** | Nebius AI Builder Hackathon | 🌐 Online | $50,000 | [Apply / View](https://nebiusaibuilderhackathon.devpost.com/) |
-| **Devpost** | Syntax Hacks 2026 | 🌐 Online | $9,420 | [Apply / View](https://syntax-hacks-2026.devpost.com/) |
+| **Devpost** | Larpathon | 🌐 Online | $500 | [Apply / View](https://larpathon1.devpost.com/) |
+| **Devpost** | Syntax Hacks 2026 | 🌐 Online | $0 | [Apply / View](https://syntax-hacks-2026.devpost.com/) |
 | **Devpost** | HackTheFashion Global'26 | 🌐 Online | $5,000 | [Apply / View](https://hackthefashion-global-26.devpost.com/) |
 | **Devpost** | Syntax Summit | 🌐 Online | $0 | [Apply / View](https://syntax-summit.devpost.com/) |
-| **Devpost** | Teens in AI Global Challenge 2027 | 🌐 Online | $0 | [Apply / View](https://teens-in-ai.devpost.com/) |
-| **Devpost** | InnovArt 2027: Art and Technology Hack Day | 🌐 Online | $0 | [Apply / View](https://innovart2027.devpost.com/) |
 | **Devpost** | ConstructEd 2026 | 🌐 Online | $500 | [Apply / View](https://constructed-2026.devpost.com/) |
+| **Devpost** | Teens in AI Global Challenge 2027 | 🌐 Online | $0 | [Apply / View](https://teens-in-ai.devpost.com/) |
 | **MLH** | DEV | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://dev.to/?utm_source=mlh&utm_medium=referral&utm_content=DEV) |
 | **MLH** | HackPrix Season 3 | 🌐 Online 🇮🇳 | Sponsor Bounties, Swag & Hardware | [Apply / View](https://s3.hackprix.tech/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackPrix+Season+3) |
 | **MLH** | JAMHacks 10 | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://jamhacks.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=JAMHacks+10) |
@@ -48,6 +48,7 @@
 | **MLH** | LinkedIn | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://www.linkedin.com/company/major-league-hacking/) |
 | **MLH** | TechTogether | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://techtogether.io) |
 | **MLH** | Fellowship FAQ | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://mlh.link/fellowship-faq) |
+| **MLH** | BrébeufHx 10.0 | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://brebeufhackathon.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Br%C3%A9beufHx+10.0) |
 | **MLH** | Hack Canada 2027 | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://hackcanada.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hack+Canada+2027) |
 | **MLH** | SheHacks  11 | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://www.shehacks.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=SheHacks%2B+11) |
 | **MLH** | DeltaHacks | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://www.deltahacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DeltaHacks) |
@@ -57,6 +58,7 @@
 | **MLH** | UofTHacks | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://uofthacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=UofTHacks) |
 | **MLH** | uOttaHack 9 | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://2027.uottahack.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=uOttaHack+9) |
 | **MLH** | Cruzhacks | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://cruzhacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Cruzhacks) |
+| **MLH** | DragonHacks | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://dragonhacks.xyz/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DragonHacks) |
 | **MLH** | DataHacks | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://datahacks.ds3ucsd.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DataHacks) |
 | **MLH** | McHacks 14 | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://mchacks.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=McHacks+14) |
 | **MLH** | nwHacks | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://nwhacks.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=nwHacks) |
@@ -66,29 +68,25 @@
 | **MLH** | Hoya Hacks | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://www.hoyahacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hoya+Hacks) |
 | **MLH** | Boilermake XIV | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://boilermake.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Boilermake+XIV) |
 | **MLH** | TechNova | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://itstechnova.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=TechNova) |
+| **MLH** | Innerve 11.0 | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://www.innerve.tech/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Innerve+11.0) |
 | **MLH** | ElleHacks | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://ellehacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=ElleHacks) |
 | **MLH** | QHacks | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://qhacks.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=QHacks) |
 | **MLH** | HackHive | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://www.hackhive.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackHive) |
-| **MLH** | Makeathon 9.0 | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://makeathon9.mlsctiet.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Makeathon+9.0) |
-| **MLH** | RoseHack | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://rosehackucr.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=RoseHack) |
-| **MLH** | TAMUhack 2027 | 🌐 Online | Sponsor Bounties, Swag & Hardware | [Apply / View](https://th27.tamuhack.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=TAMUhack+2027) |
 | **HackerEarth** | ContextCon: Remember Everything | 🌐 Online 🇮🇳 | Cash Prizes & Hiring | [Apply / View](https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/) |
-| **HackerEarth** | FORGE 2027 | 🌐 Online 🇮🇳 | Cash Prizes & Hiring | [Apply / View](https://www.hackerearth.com/challenges/hackathon/forge-2027-2/) |
-| **HackerEarth** | Patram Innovision Hackathon by BharatGen | 🌐 Online 🇮🇳 | Cash Prizes & Hiring | [Apply / View](https://www.hackerearth.com/challenges/hackathon/bharatgen-hackathon-2026/) |
-| **HackerEarth** | Full Stack Developer Specialist – Applied AI and Engineering | 🌐 Online 🇮🇳 | Cash Prizes & Hiring | [Apply / View](https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/) |
+| **HackerEarth** | FORGE 2027 | 🌐 Online 🇮🇳 | Cash Prizes & Hiring | [Apply / View](https://www.hackerearth.com/challenges/hackathon/forge-2027/) |
 | **HackerEarth** | Developer Specialist (Front-End) | 🌐 Online 🇮🇳 | Cash Prizes & Hiring | [Apply / View](https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/) |
+| **HackerEarth** | Full Stack Developer Specialist – Applied AI and Engineering | 🌐 Online 🇮🇳 | Cash Prizes & Hiring | [Apply / View](https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/) |
 | **Devfolio** | ETHChiangmai & Longevity Hackathon 2026 | 4Seas Nimman Coliving Coworking Space Nimmana Haeminda Road Lane 15 Nimmanhaemin Suthep, Mueang Chiang Mai District, Chiang Mai, Thailand 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/chiangmai) |
 | **Devfolio** | Hacksprint 3.0 | India (In-Person/Hybrid) 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/hacksprint-3) |
 | **Devfolio** | hack-mas | 🌐 Online 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/hack-mas) |
-| **Devfolio** | Hack Nexus 2027 | India (In-Person/Hybrid) 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/hack-nexus) |
-| **Devfolio** | Innerve 11.0 | Army Institute of Technology, Alandi Road, Dighi, Pune, Maharashtra, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/innerve-11) |
 | **Devfolio** | Winter of Code 6.0 | India (In-Person/Hybrid) 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/woc6) |
 | **Devfolio** | HACK WITH GDG S4 | K S R College of Engineering, KSR Kalvi Nagar, Tamil Nadu, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/hack-with-gdg-s4) |
+| **Devfolio** | Hack Nexus 2027 | India (In-Person/Hybrid) 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/hack-nexus) |
 | **Devfolio** | GOA BUILDATHON 27 | Goa, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/goa-buildathon) |
 | **Devfolio** | HACK 6.0 | NIT Hamirpur, NIT, Hamirpur, Himachal Pradesh, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/hack-1736) |
 | **Devfolio** | Startup Sengal 2027 | SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/startup-sengal-2026) |
+| **Devfolio** | Makeathon 9.0 | Thapar Institute of Engineering & Technology, Bhadson Road, Patiala, Punjab, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/makeathon-9) |
 | **Devfolio** | SKYVEX'27 | 🌐 Online 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/skyvex) |
-| **Devfolio** | Hackpulse : The heist | University of Engineering & Management (UEM), Jaipur, Jaipur, Rajasthan, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/hackpulse-the-heist) |
 | **Devfolio** | haxfinity | Amal College of Advanced Studies, Nilambur, Myladi, Eranhimangad, Kerala, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/haxfinity) |
 | **Devfolio** | PeakHacks 2027 | Hamirpur, Himachal Pradesh, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/peakhacks-2027) |
 | **Devfolio** | CODERAVE 2.0 | India (In-Person/Hybrid) 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/coderave-2) |
@@ -102,36 +100,37 @@
 | **Devfolio** | Astrathon | NIT Hamirpur, NIT, Hamirpur, Himachal Pradesh, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/astrathon) |
 | **Devfolio** | Texus 2027 | Chennai, Tamil Nadu, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/texus27) |
 | **Devfolio** | HackCelerate'27 | SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/hackcelerate27) |
+| **Devfolio** | Hackpulse : The heist | University of Engineering & Management (UEM), Jaipur, Jaipur, Rajasthan, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/hackpulse-the-heist) |
 | **Devfolio** | Diversion 2k27 | IEM Gurukul Building, EP Block, Sector V, Bidhannagar, Kolkata, West Bengal, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/diversion2k27) |
+| **Devfolio** | Binary v3 | Kalyani Government Engineering College, College Road, University Of Kalyani, Kalyani, West Bengal, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/binary-v3) |
 | **Devfolio** | MedTech Innovators Challenge | 🌐 Online 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/medtech-innovators-challenge) |
-| **Devfolio** | Hacktonix '27 | Future Institute of Engineering and Management, Sonarpur Station Road, Mission Pally, Narendrapur, Rajpur Sonarpur, West Bengal, India 🇮🇳 | Prizes & Swag | [Apply / View](https://devfolio.co/hackathons/hacktonix-27) |
-| **Unstop** | DotSlash 10.0 – Beyond the Binary | ACM NIT Surat 🇮🇳 | ₹60,000 | [Apply / View](https://unstop.com/hackathons/dotslash-100-beyond-the-binary-acm-nit-surat-1873255) |
+| **Unstop** | KU Hackathon 2027 : A 24-Hour Non-Stop Innovation Challenge | Kalinga University, Raipur 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/ku-hackathon-2027-a-24-hour-non-stop-innovation-challenge-kalinga-university-raipur-1878358) |
+| **Unstop** | Hackcelerate '27 - National Level 24-Hour Innovation Hackathon | SRM University, Ramapuram, Chennai 🇮🇳 | ₹50,000 | [Apply / View](https://unstop.com/hackathons/hackcelerate-27-national-level-24-hour-innovation-hackathon-srm-university-ramapuram-chennai-1876816) |
+| **Unstop** | kode kurio | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/kode-kurio-anil-neerukonda-institute-of-technology-and-sciences-1880128) |
+| **Unstop** | OpenGrid 1.0 | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/opengrid-10-hackhire-1879273) |
+| **Unstop** | INNERVE 11 | Army Institute of Technology (AIT), Pune 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/innerve-11-army-institute-of-technology-ait-pune-1879265) |
+| **Unstop** | National Level Hackathon 2027 | Thakur Institute of Management Studies, Career Development and Research (TIMSCDR), Mumbai 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/national-level-hackathon-2027-thakur-institute-of-management-studies-career-development-and-research-timscdr--1747444) |
+| **Unstop** | HackRift | Hoollow 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/hackrift-hoollow-1865420) |
+| **Unstop** | Brand Rebrand 2026 | 🌐 Online 🇮🇳 | ₹2,500 | [Apply / View](https://unstop.com/hackathons/brand-rebrand-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1878816) |
+| **Unstop** | YSecCyber Beginner CTF — 20 Challenges, One Night | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207) |
+| **Unstop** | DOOMVERSE Hackathon 2026 | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/doomverse-hackathon-2026-invoqe-1876152) |
+| **Unstop** | DEAD NOCTIS CTF | Koneru Lakshmaiah Education Foundation (K.L. University), Guntur 🇮🇳 | ₹50,000 | [Apply / View](https://unstop.com/hackathons/dead-noctis-ctf-koneru-lakshmaiah-education-foundation-kl-university-guntur-1866684) |
+| **Unstop** | Data Analytics Hackathon | 🌐 Online 🇮🇳 | ₹30,000 | [Apply / View](https://unstop.com/hackathons/data-analytics-hackathon-product-space-1878413) |
+| **Unstop** | NIRMAAN Hackathon | G.H. Raisoni College of Engineering and Management, Pune 🇮🇳 | ₹10,000 | [Apply / View](https://unstop.com/hackathons/nirmaan-hackathon-gh-raisoni-college-of-engineering-and-management-pune-1874095) |
 | **Unstop** | Evolvers Hyderabad Season 2 | Evolvers Hyderabad 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148) |
-| **Unstop** | ML Open - Enyugma '27-IIIT Bhagalpur | Indian Institute of Information Technology (IIIT), Bhagalpur 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/ml-open-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874965) |
-| **Unstop** | TechNova 2027 | Xavier Institute of Engineering 🇮🇳 | ₹20,000 | [Apply / View](https://unstop.com/hackathons/technova-2027-xavier-institute-of-engineering-1857150) |
 | **Unstop** | आRAMBH | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/aarambh-catalyst-crew-dev-community-1877113) |
+| **Unstop** | TechNova 2027 | Xavier Institute of Engineering 🇮🇳 | ₹20,000 | [Apply / View](https://unstop.com/hackathons/technova-2027-xavier-institute-of-engineering-1857150) |
+| **Unstop** | DotSlash 10.0 – Beyond the Binary | ACM NIT Surat 🇮🇳 | ₹60,000 | [Apply / View](https://unstop.com/hackathons/dotslash-100-beyond-the-binary-acm-nit-surat-1873255) |
+| **Unstop** | ML Open - Enyugma '27-IIIT Bhagalpur | Indian Institute of Information Technology (IIIT), Bhagalpur 🇮🇳 | ₹35,000 | [Apply / View](https://unstop.com/hackathons/ml-open-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874965) |
 | **Unstop** | Bharat AI Launchpad 2027 - National-level AI hackathon | K. J. Somaiya College of Engineering (KJSCE), Vidyavihar 🇮🇳 | ₹200,000 | [Apply / View](https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729) |
 | **Unstop** | Codestorm - Enyugma '27-IIIT Bhagalpur | Indian Institute of Information Technology (IIIT), Bhagalpur 🇮🇳 | ₹20,000 | [Apply / View](https://unstop.com/hackathons/codestorm-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874969) |
-| **Unstop** | HACKWARTS – The Wizarding Hackathon | Tech Fusion Club 🇮🇳 | ₹20,000 | [Apply / View](https://unstop.com/hackathons/hackwarts-the-wizarding-hackathon-tech-fusion-club-1871933) |
 | **Unstop** | OSINT Sprint - Enyugma '27-IIIT Bhagalpur | Indian Institute of Information Technology (IIIT), Bhagalpur 🇮🇳 | ₹15,000 | [Apply / View](https://unstop.com/hackathons/osint-sprint-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874967) |
 | **Unstop** | HackWithUs India 2026 – National Hackathon | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/hackwithus-india-2026-national-hackathon-wecodecoders-1874736) |
 | **Unstop** | HackTheThrone Hackathon | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874819) |
 | **Unstop** | Hack&Chill 4.0 | GDGC ADGIPS 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/hackchill-40-gdgc-adgips-1874966) |
 | **Unstop** | Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool | 🌐 Online 🇮🇳 | ₹30,000 | [Apply / View](https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821) |
 | **Unstop** | HACKMoR 2027 | Manav Rachna University (MRU), Faridabad 🇮🇳 | ₹20,000 | [Apply / View](https://unstop.com/hackathons/hackmor-2027-manav-rachna-university-faridabad-1851375) |
-| **Unstop** | HireXt DSA Dangal — 24-Hour DSA Hackathon 2027 | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/hirext-dsa-dangal-24-hour-dsa-hackathon-2027-hirext-intelligence-private-limited-1874279) |
+| **Unstop** | HireXt DSA Dangal — 24-Hour DSA Hackathon 2027 | 🌐 Online 🇮🇳 | ₹5,000 | [Apply / View](https://unstop.com/hackathons/hirext-dsa-dangal-24-hour-dsa-hackathon-2027-hirext-intelligence-private-limited-1874279) |
 | **Unstop** | DSA CHALLENGE 2026  | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/dsa-challenge-2026-sri-venkateswara-college-of-engineering-1874325) |
-| **Unstop** | JoyStix DTU Winter 2026 Game Jam | 🌐 Online 🇮🇳 | ₹5,000 | [Apply / View](https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928) |
-| **Unstop** | Inner Circle Hack '26  | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073) |
-| **Unstop** | SharkHack 2027 | Impulse 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/sharkhack-2027-impulse-1760483) |
-| **Unstop** | MCA - Coding Assessment | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/mca-coding-assessment-aditya-university-1872132) |
-| **Unstop** | CodeDreamer Hackathon | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189) |
-| **Unstop** | Vibe-A-Thon 2026 - The 18-Hour AI Build-a-Thon | Sipna College of Engineering and Technology (SCET), Amravati 🇮🇳 | ₹25,000 | [Apply / View](https://unstop.com/hackathons/vibe-a-thon-2026-the-18-hour-ai-build-a-thon-sipna-college-of-engineering-and-technology-scet-amravati-1862660) |
 | **Unstop** | WEFARO AI Creator Challenge 2027 — Win a Custom Website & Brand Identity | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723) |
 | **Unstop** | BuildOff 2026: Autonomous Garbage-Collecting Robot Challenge  | 🌐 Online 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836) |
-| **Unstop** | QuantFest | 🌐 Online 🇮🇳 | ₹15,000 | [Apply / View](https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952) |
-| **Unstop** | Maharashtra Student Innovation Hackathon 2027  | Acharya Shrimannarayan Polytechnic, Pipri meghe ,Wardha 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/maharashtra-student-innovation-hackathon-2027-acharya-shrimannarayan-polytechnic-pipri-meghe-wardha-1862838) |
-| **Unstop** | HackOverflow 5.0 | Pillai HOC College Of Engineering & Technology (PHCET), Maharashtra 🇮🇳 | Certificates & Mentorship | [Apply / View](https://unstop.com/hackathons/hackoverflow-50-pillai-hoc-college-of-engineering-technology-phcet-maharashtra-1866332) |
-| **Unstop** | GIT.COMMIT.PUSH HACKATHON | Swiftscale Software  🇮🇳 | ₹100,000 | [Apply / View](https://unstop.com/hackathons/gitcommitpush-hackathon-swiftscale-software-llp-1865987) |
-| **Unstop** | National Level Project Hackathon  | MIT World Peace University, Pune, Maharashtra 🇮🇳 | ₹10,000 | [Apply / View](https://unstop.com/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769) |
-| **Unstop** | CodeStorm | 🌐 Online 🇮🇳 | ₹1,000 | [Apply / View](https://unstop.com/hackathons/codestorm-igdtuw-delhi-1844684) |
