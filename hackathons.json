@@ -1,5 +1,399 @@
 [
   {
+    "id": "unstop_1911508",
+    "title": "BUILD WITH ADAPTION",
+    "url": "https://unstop.com/hackathons/build-with-adaption-national-institute-of-technology-nit-delhi-1911508",
+    "platform": "Unstop",
+    "description": "Organized by National Institute of Technology (NIT), Delhi. Register to participate and win prizes.",
+    "is_india": true,
+    "is_online": false,
+    "city": "Delhi-NCR",
+    "start_date": null,
+    "end_date": "2027-02-28T17:00:00+05:30",
+    "deadline": null,
+    "prize_pool": "Certificates & Mentorship",
+    "prize_usd_approx": 0.0,
+    "category": "Gaming & AR/VR",
+    "location": "National Institute of Technology (NIT), Delhi",
+    "tags": [
+      "Unstop",
+      "Hackathon",
+      "National Institute o",
+      "India"
+    ],
+    "thumbnail": null,
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:49.795617"
+  },
+  {
+    "id": "unstop_1903749",
+    "title": "HACK HEIST 3.0",
+    "url": "https://unstop.com/hackathons/hack-heist-30-meerut-institute-of-engineering-technology-miet-in-meerut-uttar-pradesh-1903749",
+    "platform": "Unstop",
+    "description": "Organized by Meerut Institute of Engineering & Technology (MIET) in Meerut, Uttar Pradesh. Register to participate and win prizes.",
+    "is_india": true,
+    "is_online": false,
+    "city": "Other India",
+    "start_date": null,
+    "end_date": "2027-01-31T14:00:00+05:30",
+    "deadline": null,
+    "prize_pool": "Certificates & Mentorship",
+    "prize_usd_approx": 0.0,
+    "category": "Gaming & AR/VR",
+    "location": "Meerut Institute of Engineering & Technology (MIET) in Meerut, Uttar Pradesh",
+    "tags": [
+      "Unstop",
+      "Hackathon",
+      "Meerut Institute of ",
+      "India"
+    ],
+    "thumbnail": null,
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:49.795648"
+  },
+  {
+    "id": "unstop_1911309",
+    "title": "HackXetra | TechXetra 2027 x Tezpur University",
+    "url": "https://unstop.com/hackathons/hackxetra-techxetra-2027-x-tezpur-university-tezpur-university-1911309",
+    "platform": "Unstop",
+    "description": "Organized by Tezpur University. Register to participate and win prizes.",
+    "is_india": true,
+    "is_online": false,
+    "city": "Other India",
+    "start_date": null,
+    "end_date": "2027-01-28T00:00:00+05:30",
+    "deadline": null,
+    "prize_pool": "Certificates & Mentorship",
+    "prize_usd_approx": 0.0,
+    "category": "Gaming & AR/VR",
+    "location": "Tezpur University",
+    "tags": [
+      "Unstop",
+      "Hackathon",
+      "Tezpur University",
+      "India"
+    ],
+    "thumbnail": null,
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:49.795657"
+  },
+  {
+    "id": "unstop_1911304",
+    "title": "BIRTS INNOVATE 2027",
+    "url": "https://unstop.com/hackathons/birts-innovate-2027-bansal-institute-of-research-technology-science-1911304",
+    "platform": "Unstop",
+    "description": "Organized by Bansal Institute of Research, Technology & Science. Register to participate and win prizes.",
+    "is_india": true,
+    "is_online": true,
+    "city": "Online (Virtual)",
+    "start_date": null,
+    "end_date": "2027-01-17T14:51:00+05:30",
+    "deadline": null,
+    "prize_pool": "Certificates & Mentorship",
+    "prize_usd_approx": 0.0,
+    "category": "Gaming & AR/VR",
+    "location": "Online",
+    "tags": [
+      "Unstop",
+      "Hackathon",
+      "Bansal Institute of ",
+      "Online",
+      "India"
+    ],
+    "thumbnail": null,
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:49.795664"
+  },
+  {
+    "id": "unstop_1906958",
+    "title": "PU Code Hackathon 4.0 | \u20b93 Lakh Prize Pool",
+    "url": "https://unstop.com/hackathons/pu-code-hackathon-40-rs3-lakh-prize-pool-parul-university-1906958",
+    "platform": "Unstop",
+    "description": "Organized by Parul University. Register to participate and win prizes.",
+    "is_india": true,
+    "is_online": false,
+    "city": "Other India",
+    "start_date": null,
+    "end_date": "2027-02-26T00:01:00+05:30",
+    "deadline": null,
+    "prize_pool": "\u20b925,000",
+    "prize_usd_approx": 294.11764705882354,
+    "category": "Gaming & AR/VR",
+    "location": "Parul University",
+    "tags": [
+      "Unstop",
+      "Hackathon",
+      "Parul University",
+      "India"
+    ],
+    "thumbnail": null,
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:49.795680"
+  },
+  {
+    "id": "unstop_1910706",
+    "title": "PROMPT TO PRODUCT 2K27 \u2013 AI-Assisted Software Development Challenge",
+    "url": "https://unstop.com/hackathons/prompt-to-product-2k27-ai-assisted-software-development-challenge-jadavpur-university-kolkata-1910706",
+    "platform": "Unstop",
+    "description": "Organized by Jadavpur University (JU), Kolkata. Register to participate and win prizes.",
+    "is_india": true,
+    "is_online": true,
+    "city": "Online (Virtual)",
+    "start_date": null,
+    "end_date": "2027-01-10T00:00:00+05:30",
+    "deadline": null,
+    "prize_pool": "\u20b9500",
+    "prize_usd_approx": 5.882352941176471,
+    "category": "AI & ML",
+    "location": "Online",
+    "tags": [
+      "Unstop",
+      "Hackathon",
+      "Jadavpur University ",
+      "Online",
+      "India"
+    ],
+    "thumbnail": null,
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:49.795689"
+  },
+  {
+    "id": "unstop_1889868",
+    "title": "Hack With Mumbai 4.0",
+    "url": "https://unstop.com/hackathons/hack-with-mumbai-40-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-navi-mumbai-1889868",
+    "platform": "Unstop",
+    "description": "Organized by Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai. Register to participate and win prizes.",
+    "is_india": true,
+    "is_online": false,
+    "city": "Mumbai",
+    "start_date": null,
+    "end_date": "2027-02-15T00:00:00+05:30",
+    "deadline": null,
+    "prize_pool": "Certificates & Mentorship",
+    "prize_usd_approx": 0.0,
+    "category": "AI & ML",
+    "location": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+    "tags": [
+      "Unstop",
+      "Hackathon",
+      "Bharati Vidyapeeth D",
+      "India"
+    ],
+    "thumbnail": null,
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:49.795698"
+  },
+  {
+    "id": "unstop_1910858",
+    "title": "Forge-A-Thon",
+    "url": "https://unstop.com/hackathons/forge-a-thon-e-summit-2027-iiitn-1910858",
+    "platform": "Unstop",
+    "description": "Organized by Indian Institute of Information Technology (IIIT), Nagpur. Register to participate and win prizes.",
+    "is_india": true,
+    "is_online": false,
+    "city": "Other India",
+    "start_date": null,
+    "end_date": "2027-01-15T00:00:03+05:30",
+    "deadline": null,
+    "prize_pool": "\u20b920,000",
+    "prize_usd_approx": 235.2941176470588,
+    "category": "Gaming & AR/VR",
+    "location": "Indian Institute of Information Technology (IIIT), Nagpur",
+    "tags": [
+      "Unstop",
+      "Hackathon",
+      "Indian Institute of ",
+      "India"
+    ],
+    "thumbnail": null,
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:49.795718"
+  },
+  {
+    "id": "unstop_1903911",
+    "title": "Echelon 2.0 AIxCyberSecurity Hackathon",
+    "url": "https://unstop.com/hackathons/echelon-20-aixcybersecurity-hackathon-acm-nit-surat-1903911",
+    "platform": "Unstop",
+    "description": "Organized by ACM NIT Surat. Register to participate and win prizes.",
+    "is_india": true,
+    "is_online": false,
+    "city": "Other India",
+    "start_date": null,
+    "end_date": "2027-03-21T23:59:00+05:30",
+    "deadline": null,
+    "prize_pool": "Certificates & Mentorship",
+    "prize_usd_approx": 0.0,
+    "category": "AI & ML",
+    "location": "ACM NIT Surat",
+    "tags": [
+      "Unstop",
+      "Hackathon",
+      "ACM NIT Surat",
+      "India"
+    ],
+    "thumbnail": null,
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:49.795725"
+  },
+  {
+    "id": "unstop_1909299",
+    "title": "PROMPT TO PIXEL | VEKTO \u201927 \u00d7 OSEN Tech Fest",
+    "url": "https://unstop.com/hackathons/prompt-to-pixel-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-col-1909299",
+    "platform": "Unstop",
+    "description": "Organized by Government Polytechnic College Attingal. Register to participate and win prizes.",
+    "is_india": true,
+    "is_online": false,
+    "city": "Other India",
+    "start_date": null,
+    "end_date": "2027-01-12T23:59:00+05:30",
+    "deadline": null,
+    "prize_pool": "Certificates & Mentorship",
+    "prize_usd_approx": 0.0,
+    "category": "Gaming & AR/VR",
+    "location": "Government Polytechnic College Attingal",
+    "tags": [
+      "Unstop",
+      "Hackathon",
+      "Government Polytechn",
+      "India"
+    ],
+    "thumbnail": null,
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:49.795731"
+  },
+  {
+    "id": "unstop_1909296",
+    "title": "BLIND 30 | VEKTO \u201927 \u00d7 OSEN Tech Fest",
+    "url": "https://unstop.com/hackathons/blind-30-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-at-1909296",
+    "platform": "Unstop",
+    "description": "Organized by Government Polytechnic College Attingal. Register to participate and win prizes.",
+    "is_india": true,
+    "is_online": false,
+    "city": "Other India",
+    "start_date": null,
+    "end_date": "2027-01-12T23:59:00+05:30",
+    "deadline": null,
+    "prize_pool": "Certificates & Mentorship",
+    "prize_usd_approx": 0.0,
+    "category": "Gaming & AR/VR",
+    "location": "Government Polytechnic College Attingal",
+    "tags": [
+      "Unstop",
+      "Hackathon",
+      "Government Polytechn",
+      "India"
+    ],
+    "thumbnail": null,
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:49.795736"
+  },
+  {
+    "id": "unstop_1909297",
+    "title": "CLONE 5 | VEKTO \u201927 \u00d7 OSEN Tech Fest",
+    "url": "https://unstop.com/hackathons/clone-5-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909297",
+    "platform": "Unstop",
+    "description": "Organized by Government Polytechnic College Attingal. Register to participate and win prizes.",
+    "is_india": true,
+    "is_online": false,
+    "city": "Other India",
+    "start_date": null,
+    "end_date": "2027-01-12T23:59:00+05:30",
+    "deadline": null,
+    "prize_pool": "Certificates & Mentorship",
+    "prize_usd_approx": 0.0,
+    "category": "Gaming & AR/VR",
+    "location": "Government Polytechnic College Attingal",
+    "tags": [
+      "Unstop",
+      "Hackathon",
+      "Government Polytechn",
+      "India"
+    ],
+    "thumbnail": null,
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:49.795741"
+  },
+  {
+    "id": "unstop_1909340",
+    "title": "National Space Hackathon 2027",
+    "url": "https://unstop.com/hackathons/national-space-hackathon-2027-tryst-iit-delhi-1909340",
+    "platform": "Unstop",
+    "description": "Organized by Indian Institute of Technology (IIT), Delhi. Register to participate and win prizes.",
+    "is_india": true,
+    "is_online": true,
+    "city": "Online (Virtual)",
+    "start_date": null,
+    "end_date": "2027-01-31T14:54:00+05:30",
+    "deadline": null,
+    "prize_pool": "Certificates & Mentorship",
+    "prize_usd_approx": 0.0,
+    "category": "Gaming & AR/VR",
+    "location": "Online",
+    "tags": [
+      "Unstop",
+      "Hackathon",
+      "Indian Institute of ",
+      "Online",
+      "India"
+    ],
+    "thumbnail": null,
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:49.795749"
+  },
+  {
+    "id": "unstop_1909294",
+    "title": "HACK 60 | VEKTO \u201927 \u00d7 OSEN Tech Fest",
+    "url": "https://unstop.com/hackathons/hack-60-vekto-27-osen-tech-fest-vekto-27-osen-kerala-state-level-tech-fest-government-polytechnic-college-att-1909294",
+    "platform": "Unstop",
+    "description": "Organized by Government Polytechnic College Attingal. Register to participate and win prizes.",
+    "is_india": true,
+    "is_online": false,
+    "city": "Other India",
+    "start_date": null,
+    "end_date": "2027-01-12T23:59:00+05:30",
+    "deadline": null,
+    "prize_pool": "\u20b9200,000",
+    "prize_usd_approx": 2352.9411764705883,
+    "category": "Gaming & AR/VR",
+    "location": "Government Polytechnic College Attingal",
+    "tags": [
+      "Unstop",
+      "Hackathon",
+      "Government Polytechn",
+      "India"
+    ],
+    "thumbnail": null,
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:49.795756"
+  },
+  {
+    "id": "unstop_1909377",
+    "title": "DAWN 2027",
+    "url": "https://unstop.com/hackathons/dawn-2027-httpschatwhatsappcomgamvf2eggsy0omplhfnw0esclpaiam2-stampers-1909377",
+    "platform": "Unstop",
+    "description": "Organized by STAMPERS. Register to participate and win prizes.",
+    "is_india": true,
+    "is_online": true,
+    "city": "Online (Virtual)",
+    "start_date": null,
+    "end_date": "2027-01-19T00:00:00+05:30",
+    "deadline": null,
+    "prize_pool": "\u20b95,000",
+    "prize_usd_approx": 58.8235294117647,
+    "category": "Gaming & AR/VR",
+    "location": "Online",
+    "tags": [
+      "Unstop",
+      "Hackathon",
+      "STAMPERS",
+      "Online",
+      "India"
+    ],
+    "thumbnail": null,
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:49.795762"
+  },
+  {
     "id": "unstop_1895527",
     "title": "Tesseract-2027",
     "url": "https://unstop.com/hackathons/tesseract-2027-parsec-70-iit-dharwad-1895527",
@@ -23,34 +417,7 @@
     ],
     "thumbnail": null,
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435262"
-  },
-  {
-    "id": "unstop_1908207",
-    "title": "MockAgent AI Hackathon 2027 \u2013 Build, Test & Innovate AI Agents",
-    "url": "https://unstop.com/hackathons/mockagent-ai-hackathon-2027-build-test-innovate-ai-agents-mockagent-ai-innovation-challenge-2027-mockagent-1908207",
-    "platform": "Unstop",
-    "description": "Organized by Mockagent. Register to participate and win prizes.",
-    "is_india": true,
-    "is_online": true,
-    "city": "Online (Virtual)",
-    "start_date": null,
-    "end_date": "2027-01-14T00:00:00+05:30",
-    "deadline": null,
-    "prize_pool": "Certificates & Mentorship",
-    "prize_usd_approx": 0.0,
-    "category": "AI & ML",
-    "location": "Online",
-    "tags": [
-      "Unstop",
-      "Hackathon",
-      "Mockagent",
-      "Online",
-      "India"
-    ],
-    "thumbnail": null,
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435292"
+    "fetched_at": "2027-01-02T09:27:49.795769"
   },
   {
     "id": "unstop_1907017",
@@ -77,59 +444,7 @@
     ],
     "thumbnail": null,
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435302"
-  },
-  {
-    "id": "unstop_1880576",
-    "title": "ASTRAVA v2",
-    "url": "https://unstop.com/hackathons/astrava-v2-dr-ambedkar-institute-of-technology-dr-ait-bangalore-1880576",
-    "platform": "Unstop",
-    "description": "Organized by Dr. Ambedkar Institute of Technology (Dr. AIT), Bangalore. Register to participate and win prizes.",
-    "is_india": true,
-    "is_online": false,
-    "city": "Bengaluru",
-    "start_date": null,
-    "end_date": "2027-03-25T12:00:00+05:30",
-    "deadline": null,
-    "prize_pool": "\u20b935,000",
-    "prize_usd_approx": 411.7647058823529,
-    "category": "AI & ML",
-    "location": "Dr. Ambedkar Institute of Technology (Dr. AIT), Bangalore",
-    "tags": [
-      "Unstop",
-      "Hackathon",
-      "Dr. Ambedkar Institu",
-      "India"
-    ],
-    "thumbnail": null,
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435319"
-  },
-  {
-    "id": "unstop_1903124",
-    "title": "InnovateNSUT'27",
-    "url": "https://unstop.com/hackathons/innovatensut27-avinya27-netaji-subhas-university-of-technology-nsut-delhi-1903124",
-    "platform": "Unstop",
-    "description": "Organized by Netaji Subhas University of Technology (NSUT), Delhi. Register to participate and win prizes.",
-    "is_india": true,
-    "is_online": false,
-    "city": "Delhi-NCR",
-    "start_date": null,
-    "end_date": "2027-01-24T15:00:29+05:30",
-    "deadline": null,
-    "prize_pool": "\u20b9100,000",
-    "prize_usd_approx": 1176.4705882352941,
-    "category": "Gaming & AR/VR",
-    "location": "Netaji Subhas University of Technology (NSUT), Delhi",
-    "tags": [
-      "Unstop",
-      "Hackathon",
-      "Netaji Subhas Univer",
-      "India"
-    ],
-    "thumbnail": null,
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435328"
+    "fetched_at": "2027-01-02T09:27:49.795775"
   },
   {
     "id": "unstop_1888883",
@@ -155,7 +470,7 @@
     ],
     "thumbnail": null,
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435340"
+    "fetched_at": "2027-01-02T09:27:49.795783"
   },
   {
     "id": "unstop_1906840",
@@ -181,33 +496,7 @@
     ],
     "thumbnail": null,
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435350"
-  },
-  {
-    "id": "unstop_1905339",
-    "title": "HackXelerate \u201927 \u2013 National Level 24-Hour Hackathon",
-    "url": "https://unstop.com/hackathons/hackxelerate-27-national-level-24-hour-hackathon-kpr-institution-of-engineering-and-technology-1905339",
-    "platform": "Unstop",
-    "description": "Organized by KPR Institution of Engineering and Technology. Register to participate and win prizes.",
-    "is_india": true,
-    "is_online": false,
-    "city": "Other India",
-    "start_date": null,
-    "end_date": "2027-02-03T16:00:00+05:30",
-    "deadline": null,
-    "prize_pool": "\u20b925,000",
-    "prize_usd_approx": 294.11764705882354,
-    "category": "Gaming & AR/VR",
-    "location": "KPR Institution of Engineering and Technology",
-    "tags": [
-      "Unstop",
-      "Hackathon",
-      "KPR Institution of E",
-      "India"
-    ],
-    "thumbnail": null,
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435369"
+    "fetched_at": "2027-01-02T09:27:49.795789"
   },
   {
     "id": "unstop_1862324",
@@ -219,7 +508,7 @@
     "is_online": false,
     "city": "Other India",
     "start_date": null,
-    "end_date": "2027-01-02T00:00:00+05:30",
+    "end_date": "2027-01-20T00:00:00+05:30",
     "deadline": null,
     "prize_pool": "Certificates & Mentorship",
     "prize_usd_approx": 0.0,
@@ -233,33 +522,7 @@
     ],
     "thumbnail": null,
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435384"
-  },
-  {
-    "id": "unstop_1905740",
-    "title": "Incursion of Coders \u2014 8-Hour Build Hackathon",
-    "url": "https://unstop.com/hackathons/incursion-of-coders-8-hour-build-hackathon-vikram-university-ujjain-1905740",
-    "platform": "Unstop",
-    "description": "Organized by Vikram University, Ujjain. Register to participate and win prizes.",
-    "is_india": true,
-    "is_online": false,
-    "city": "Other India",
-    "start_date": null,
-    "end_date": "2027-01-06T00:00:00+05:30",
-    "deadline": null,
-    "prize_pool": "Certificates & Mentorship",
-    "prize_usd_approx": 0.0,
-    "category": "AI & ML",
-    "location": "Vikram University, Ujjain",
-    "tags": [
-      "Unstop",
-      "Hackathon",
-      "Vikram University, U",
-      "India"
-    ],
-    "thumbnail": null,
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435392"
+    "fetched_at": "2027-01-02T09:27:49.795794"
   },
   {
     "id": "unstop_1894840",
@@ -285,7 +548,7 @@
     ],
     "thumbnail": null,
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435400"
+    "fetched_at": "2027-01-02T09:27:49.795798"
   },
   {
     "id": "unstop_1906626",
@@ -311,34 +574,59 @@
     ],
     "thumbnail": null,
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435409"
+    "fetched_at": "2027-01-02T09:27:49.795805"
   },
   {
     "id": "unstop_1906321",
-    "title": "Navonmesh 27",
+    "title": "Navonmesh 2027 National Level 24 Hours Hackathon",
     "url": "https://unstop.com/hackathons/navonmesh-27-mes-institute-of-management-career-courses-imcc-pune-1906321",
     "platform": "Unstop",
     "description": "Organized by MES Institute of Management & Career Courses (IMCC), Pune. Register to participate and win prizes.",
     "is_india": true,
-    "is_online": true,
-    "city": "Online (Virtual)",
+    "is_online": false,
+    "city": "Pune",
     "start_date": null,
     "end_date": "2027-02-27T18:00:00+05:30",
     "deadline": null,
     "prize_pool": "\u20b9125,000",
     "prize_usd_approx": 1470.5882352941176,
     "category": "Gaming & AR/VR",
-    "location": "Online",
+    "location": "MES Institute of Management & Career Courses (IMCC), Pune",
     "tags": [
       "Unstop",
       "Hackathon",
       "MES Institute of Man",
-      "Online",
       "India"
     ],
     "thumbnail": null,
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435418"
+    "fetched_at": "2027-01-02T09:27:49.795810"
+  },
+  {
+    "id": "unstop_1878995",
+    "title": "Neurathon 2027",
+    "url": "https://unstop.com/hackathons/neurathon-2027-national-institute-of-technology-nit-silchar-1878995",
+    "platform": "Unstop",
+    "description": "Organized by National Institute of Technology (NIT), Silchar. Register to participate and win prizes.",
+    "is_india": true,
+    "is_online": false,
+    "city": "Other India",
+    "start_date": null,
+    "end_date": "2027-03-07T22:00:00+05:30",
+    "deadline": null,
+    "prize_pool": "\u20b935,000",
+    "prize_usd_approx": 411.7647058823529,
+    "category": "Gaming & AR/VR",
+    "location": "National Institute of Technology (NIT), Silchar",
+    "tags": [
+      "Unstop",
+      "Hackathon",
+      "National Institute o",
+      "India"
+    ],
+    "thumbnail": null,
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:49.795819"
   },
   {
     "id": "unstop_1906593",
@@ -364,7 +652,7 @@
     ],
     "thumbnail": null,
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435424"
+    "fetched_at": "2027-01-02T09:27:49.795824"
   },
   {
     "id": "unstop_1905076",
@@ -390,7 +678,7 @@
     ],
     "thumbnail": null,
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435430"
+    "fetched_at": "2027-01-02T09:27:49.795829"
   },
   {
     "id": "unstop_1892393",
@@ -416,7 +704,7 @@
     ],
     "thumbnail": null,
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435439"
+    "fetched_at": "2027-01-02T09:27:49.795834"
   },
   {
     "id": "unstop_1882664",
@@ -443,112 +731,7 @@
     ],
     "thumbnail": null,
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435448"
-  },
-  {
-    "id": "unstop_1903120",
-    "title": "TECHNOVATION 2027 - Bug Hunt & Code Auditor ",
-    "url": "https://unstop.com/hackathons/technovation-2027-bug-hunt-code-auditor-career-point-cp-university-kota-1903120",
-    "platform": "Unstop",
-    "description": "Organized by Career Point (CP) University, Kota. Register to participate and win prizes.",
-    "is_india": true,
-    "is_online": false,
-    "city": "Other India",
-    "start_date": null,
-    "end_date": "2027-01-08T00:00:00+05:30",
-    "deadline": null,
-    "prize_pool": "Certificates & Mentorship",
-    "prize_usd_approx": 0.0,
-    "category": "Gaming & AR/VR",
-    "location": "Career Point (CP) University, Kota",
-    "tags": [
-      "Unstop",
-      "Hackathon",
-      "Career Point (CP) Un",
-      "India"
-    ],
-    "thumbnail": null,
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435454"
-  },
-  {
-    "id": "unstop_1902873",
-    "title": "Grand Hackathon \u2013 Technovation 2027",
-    "url": "https://unstop.com/hackathons/grand-hackathon-technovation-2027-technovation-2027-career-point-cp-university-kota-1902873",
-    "platform": "Unstop",
-    "description": "Organized by Career Point (CP) University, Kota. Register to participate and win prizes.",
-    "is_india": true,
-    "is_online": true,
-    "city": "Online (Virtual)",
-    "start_date": null,
-    "end_date": "2027-01-08T00:00:00+05:30",
-    "deadline": null,
-    "prize_pool": "Certificates & Mentorship",
-    "prize_usd_approx": 0.0,
-    "category": "Gaming & AR/VR",
-    "location": "Online",
-    "tags": [
-      "Unstop",
-      "Hackathon",
-      "Career Point (CP) Un",
-      "Online",
-      "India"
-    ],
-    "thumbnail": null,
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435460"
-  },
-  {
-    "id": "unstop_1902457",
-    "title": "Codeft 7.0",
-    "url": "https://unstop.com/hackathons/codeft-70-army-institute-of-technology-ait-pune-1902457",
-    "platform": "Unstop",
-    "description": "Organized by Army Institute of Technology (AIT), Pune. Register to participate and win prizes.",
-    "is_india": true,
-    "is_online": false,
-    "city": "Pune",
-    "start_date": null,
-    "end_date": "2027-02-27T23:59:00+05:30",
-    "deadline": null,
-    "prize_pool": "\u20b920,000",
-    "prize_usd_approx": 235.2941176470588,
-    "category": "AI & ML",
-    "location": "Army Institute of Technology (AIT), Pune",
-    "tags": [
-      "Unstop",
-      "Hackathon",
-      "Army Institute of Te",
-      "India"
-    ],
-    "thumbnail": null,
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435467"
-  },
-  {
-    "id": "unstop_1876231",
-    "title": "ARONEX 1.0 \u2013 24 Hours National Level Hackathon",
-    "url": "https://unstop.com/hackathons/aronex-10-24-hours-national-level-hackathon-sharadchandra-pawar-colloge-of-engineering-dumbareadi-1876231",
-    "platform": "Unstop",
-    "description": "Organized by Sharadchandra Pawar Colloge of Engineering Dumbareadi. Register to participate and win prizes.",
-    "is_india": true,
-    "is_online": false,
-    "city": "Other India",
-    "start_date": null,
-    "end_date": "2027-01-15T00:00:00+05:30",
-    "deadline": null,
-    "prize_pool": "\u20b925,000",
-    "prize_usd_approx": 294.11764705882354,
-    "category": "Gaming & AR/VR",
-    "location": "Sharadchandra Pawar Colloge of Engineering Dumbareadi",
-    "tags": [
-      "Unstop",
-      "Hackathon",
-      "Sharadchandra Pawar ",
-      "India"
-    ],
-    "thumbnail": null,
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435474"
+    "fetched_at": "2027-01-02T09:27:49.795841"
   },
   {
     "id": "unstop_1906228",
@@ -575,156 +758,22 @@
     ],
     "thumbnail": null,
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435480"
+    "fetched_at": "2027-01-02T09:27:49.795847"
   },
   {
-    "id": "unstop_1878995",
-    "title": "Neurathon 2027",
-    "url": "https://unstop.com/hackathons/neurathon-2027-national-institute-of-technology-nit-silchar-1878995",
-    "platform": "Unstop",
-    "description": "Organized by National Institute of Technology (NIT), Silchar. Register to participate and win prizes.",
-    "is_india": true,
-    "is_online": false,
-    "city": "Other India",
-    "start_date": null,
-    "end_date": "2027-03-07T22:00:00+05:30",
-    "deadline": null,
-    "prize_pool": "\u20b935,000",
-    "prize_usd_approx": 411.7647058823529,
-    "category": "Gaming & AR/VR",
-    "location": "National Institute of Technology (NIT), Silchar",
-    "tags": [
-      "Unstop",
-      "Hackathon",
-      "National Institute o",
-      "India"
-    ],
-    "thumbnail": null,
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435489"
-  },
-  {
-    "id": "unstop_1901174",
-    "title": "Sudo Code",
-    "url": "https://unstop.com/hackathons/sudo-code-inventum-anil-neerukonda-institute-of-technology-and-sciences-1901174",
-    "platform": "Unstop",
-    "description": "Organized by Anil Neerukonda Institute of Technology and Sciences. Register to participate and win prizes.",
-    "is_india": true,
-    "is_online": true,
-    "city": "Online (Virtual)",
-    "start_date": null,
-    "end_date": "2027-01-08T00:00:00+05:30",
-    "deadline": null,
-    "prize_pool": "\u20b92,000",
-    "prize_usd_approx": 23.529411764705884,
-    "category": "Gaming & AR/VR",
-    "location": "Online",
-    "tags": [
-      "Unstop",
-      "Hackathon",
-      "Anil Neerukonda Inst",
-      "Online",
-      "India"
-    ],
-    "thumbnail": null,
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435499"
-  },
-  {
-    "id": "unstop_1907549",
-    "title": "Vibe Coding Hackathon 2027",
-    "url": "https://unstop.com/hackathons/vibe-coding-hackathon-2027-builderunionlabs-1907549",
-    "platform": "Unstop",
-    "description": "Organized by BuilderUnionLabs. Register to participate and win prizes.",
-    "is_india": true,
-    "is_online": true,
-    "city": "Online (Virtual)",
-    "start_date": null,
-    "end_date": "2027-01-10T23:59:00+05:30",
-    "deadline": null,
-    "prize_pool": "\u20b960,000",
-    "prize_usd_approx": 705.8823529411765,
-    "category": "Gaming & AR/VR",
-    "location": "Online",
-    "tags": [
-      "Unstop",
-      "Hackathon",
-      "BuilderUnionLabs",
-      "Online",
-      "India"
-    ],
-    "thumbnail": null,
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435511"
-  },
-  {
-    "id": "unstop_1905771",
-    "title": "AdaptBuildX",
-    "url": "https://unstop.com/hackathons/adaptbuildx-campus-code-1905771",
-    "platform": "Unstop",
-    "description": "Organized by Campus Code. Register to participate and win prizes.",
-    "is_india": true,
-    "is_online": true,
-    "city": "Online (Virtual)",
-    "start_date": null,
-    "end_date": "2027-02-12T23:59:00+05:30",
-    "deadline": null,
-    "prize_pool": "\u20b98,000",
-    "prize_usd_approx": 94.11764705882354,
-    "category": "Gaming & AR/VR",
-    "location": "Online",
-    "tags": [
-      "Unstop",
-      "Hackathon",
-      "Campus Code",
-      "Online",
-      "India"
-    ],
-    "thumbnail": null,
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435518"
-  },
-  {
-    "id": "unstop_1903973",
-    "title": "Bharat Edge Builders 2027",
-    "url": "https://unstop.com/hackathons/bharat-edge-builders-2027-iiti-drishti-cps-foundation-iit-indore-1903973",
-    "platform": "Unstop",
-    "description": "Organized by IITI Drishti CPS Foundation (IIT Indore). Register to participate and win prizes.",
-    "is_india": true,
-    "is_online": true,
-    "city": "Online (Virtual)",
-    "start_date": null,
-    "end_date": "2027-01-04T23:59:00+05:30",
-    "deadline": null,
-    "prize_pool": "Certificates & Mentorship",
-    "prize_usd_approx": 0.0,
-    "category": "Gaming & AR/VR",
-    "location": "Online",
-    "tags": [
-      "Unstop",
-      "Hackathon",
-      "IITI Drishti CPS Fou",
-      "Online",
-      "India"
-    ],
-    "thumbnail": null,
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435527"
-  },
-  {
-    "id": "unstop_1906319",
-    "title": "Parallax - Quantitative Trading Challenge",
-    "url": "https://unstop.com/hackathons/parallax-quantitative-trading-challenge-netaji-subhas-university-of-technology-nsut-delhi-1906319",
+    "id": "unstop_1903124",
+    "title": "InnovateNSUT'27",
+    "url": "https://unstop.com/hackathons/innovatensut27-avinya27-netaji-subhas-university-of-technology-nsut-delhi-1903124",
     "platform": "Unstop",
     "description": "Organized by Netaji Subhas University of Technology (NSUT), Delhi. Register to participate and win prizes.",
     "is_india": true,
     "is_online": false,
     "city": "Delhi-NCR",
     "start_date": null,
-    "end_date": "2027-01-31T16:00:00+05:30",
+    "end_date": "2027-01-24T15:00:29+05:30",
     "deadline": null,
-    "prize_pool": "\u20b916,000",
-    "prize_usd_approx": 188.23529411764707,
+    "prize_pool": "\u20b9100,000",
+    "prize_usd_approx": 1176.4705882352941,
     "category": "Gaming & AR/VR",
     "location": "Netaji Subhas University of Technology (NSUT), Delhi",
     "tags": [
@@ -735,60 +784,7 @@
     ],
     "thumbnail": null,
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435534"
-  },
-  {
-    "id": "unstop_1899652",
-    "title": "Build for Viksit Bharat",
-    "url": "https://unstop.com/hackathons/build-for-viksit-bharat-knownshare-1899652",
-    "platform": "Unstop",
-    "description": "Organized by Knownshare. Register to participate and win prizes.",
-    "is_india": true,
-    "is_online": true,
-    "city": "Online (Virtual)",
-    "start_date": null,
-    "end_date": "2027-01-26T21:59:00+05:30",
-    "deadline": null,
-    "prize_pool": "\u20b95,000",
-    "prize_usd_approx": 58.8235294117647,
-    "category": "Gaming & AR/VR",
-    "location": "Online",
-    "tags": [
-      "Unstop",
-      "Hackathon",
-      "Knownshare",
-      "Online",
-      "India"
-    ],
-    "thumbnail": null,
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435540"
-  },
-  {
-    "id": "unstop_1875905",
-    "title": "DataVerse 2.0",
-    "url": "https://unstop.com/hackathons/dataverse-20-kiet-deemed-to-univeristy-1875905",
-    "platform": "Unstop",
-    "description": "Organized by KIET deemed to Univeristy. Register to participate and win prizes.",
-    "is_india": true,
-    "is_online": false,
-    "city": "Other India",
-    "start_date": null,
-    "end_date": "2027-01-24T00:00:00+05:30",
-    "deadline": null,
-    "prize_pool": "Certificates & Mentorship",
-    "prize_usd_approx": 0.0,
-    "category": "Gaming & AR/VR",
-    "location": "KIET deemed to Univeristy",
-    "tags": [
-      "Unstop",
-      "Hackathon",
-      "KIET deemed to Unive",
-      "India"
-    ],
-    "thumbnail": null,
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.435546"
+    "fetched_at": "2027-01-02T09:27:49.795852"
   },
   {
     "id": "devpost_32026",
@@ -816,7 +812,7 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/839/029/datas/medium_square.png",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.530848"
+    "fetched_at": "2027-01-02T09:27:49.890391"
   },
   {
     "id": "devpost_31893",
@@ -844,7 +840,7 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/786/948/datas/medium_square.png",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.530873"
+    "fetched_at": "2027-01-02T09:27:49.890409"
   },
   {
     "id": "devpost_31571",
@@ -872,7 +868,7 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/636/541/datas/medium_square.png",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.530886"
+    "fetched_at": "2027-01-02T09:27:49.890419"
   },
   {
     "id": "devpost_30455",
@@ -900,7 +896,7 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/321/162/datas/medium_square.png",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.530896"
+    "fetched_at": "2027-01-02T09:27:49.890426"
   },
   {
     "id": "devpost_32197",
@@ -928,7 +924,7 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/215/045/datas/medium_square.png",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.530906"
+    "fetched_at": "2027-01-02T09:27:49.890434"
   },
   {
     "id": "devpost_31886",
@@ -956,7 +952,7 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/207/671/datas/medium_square.png",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.530915"
+    "fetched_at": "2027-01-02T09:27:49.890441"
   },
   {
     "id": "devpost_32103",
@@ -982,7 +978,7 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/854/379/datas/medium_square.png",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.530925"
+    "fetched_at": "2027-01-02T09:27:49.890447"
   },
   {
     "id": "devpost_30740",
@@ -1010,7 +1006,7 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/909/585/datas/medium_square.png",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.530941"
+    "fetched_at": "2027-01-02T09:27:49.890461"
   },
   {
     "id": "devpost_32423",
@@ -1038,7 +1034,7 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/224/625/datas/medium_square.png",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.530951"
+    "fetched_at": "2027-01-02T09:27:49.890469"
   },
   {
     "id": "devpost_32230",
@@ -1066,7 +1062,7 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/994/680/datas/medium_square.png",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.673168"
+    "fetched_at": "2027-01-02T09:27:49.993988"
   },
   {
     "id": "devpost_31873",
@@ -1094,7 +1090,7 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/705/871/datas/medium_square.jpg",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.673191"
+    "fetched_at": "2027-01-02T09:27:49.994016"
   },
   {
     "id": "devpost_31905",
@@ -1122,7 +1118,33 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/903/863/datas/medium_square.jpg",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.673201"
+    "fetched_at": "2027-01-02T09:27:49.994024"
+  },
+  {
+    "id": "devpost_31134",
+    "title": "MACHINE AGE",
+    "url": "https://machineage.devpost.com/",
+    "platform": "Devpost",
+    "description": "Hosted by Paramam. Submission period: Jan 01 - Mar 31, 2027.",
+    "is_india": false,
+    "is_online": true,
+    "city": "Online (Virtual)",
+    "start_date": "Jan 01 - Mar 31, 2027",
+    "end_date": null,
+    "deadline": null,
+    "prize_pool": "$10,000",
+    "prize_usd_approx": 10000.0,
+    "category": "AI & ML",
+    "location": "Online",
+    "tags": [
+      "Devpost",
+      "Global",
+      "Machine Learning/AI",
+      "Online"
+    ],
+    "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/988/522/datas/medium_square.png",
+    "status": "Ongoing",
+    "fetched_at": "2027-01-02T09:27:49.994031"
   },
   {
     "id": "devpost_31108",
@@ -1150,33 +1172,7 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/163/349/datas/medium_square.jpg",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.673209"
-  },
-  {
-    "id": "devpost_31134",
-    "title": "MACHINE AGE",
-    "url": "https://machineage.devpost.com/",
-    "platform": "Devpost",
-    "description": "Hosted by Paramam. Submission period: Jan 01 - Mar 31, 2027.",
-    "is_india": false,
-    "is_online": true,
-    "city": "Online (Virtual)",
-    "start_date": "Jan 01 - Mar 31, 2027",
-    "end_date": null,
-    "deadline": null,
-    "prize_pool": "$10,000",
-    "prize_usd_approx": 10000.0,
-    "category": "AI & ML",
-    "location": "Online",
-    "tags": [
-      "Devpost",
-      "Global",
-      "Machine Learning/AI",
-      "Online"
-    ],
-    "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/988/522/datas/medium_square.png",
-    "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.673217"
+    "fetched_at": "2027-01-02T09:27:49.994036"
   },
   {
     "id": "devpost_30764",
@@ -1204,7 +1200,7 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/004/929/208/datas/medium_square.png",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.673224"
+    "fetched_at": "2027-01-02T09:27:49.994042"
   },
   {
     "id": "devpost_32071",
@@ -1232,7 +1228,7 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/933/759/datas/medium_square.png",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.673232"
+    "fetched_at": "2027-01-02T09:27:49.994048"
   },
   {
     "id": "devpost_32134",
@@ -1260,7 +1256,7 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/064/459/datas/medium_square.png",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.673239"
+    "fetched_at": "2027-01-02T09:27:49.994054"
   },
   {
     "id": "devpost_32296",
@@ -1288,10 +1284,10 @@
     ],
     "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/062/007/datas/medium_square.png",
     "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:28.673253"
+    "fetched_at": "2027-01-02T09:27:49.994060"
   },
   {
-    "id": "mlh_7323261974833363370",
+    "id": "mlh_6580290860758827662",
     "title": "DEV",
     "url": "https://dev.to/?utm_source=mlh&utm_medium=referral&utm_content=DEV",
     "platform": "MLH",
@@ -1314,10 +1310,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.482921"
+    "fetched_at": "2027-01-02T09:27:49.842138"
   },
   {
-    "id": "mlh_7827346978656621997",
+    "id": "mlh_5474135676215653125",
     "title": "HackPrix Season 3",
     "url": "https://s3.hackprix.tech/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackPrix+Season+3",
     "platform": "MLH",
@@ -1341,10 +1337,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.482991"
+    "fetched_at": "2027-01-02T09:27:49.842187"
   },
   {
-    "id": "mlh_1962506923039928409",
+    "id": "mlh_3484246544225893277",
     "title": "JAMHacks 10",
     "url": "https://jamhacks.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=JAMHacks+10",
     "platform": "MLH",
@@ -1367,10 +1363,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483029"
+    "fetched_at": "2027-01-02T09:27:49.842215"
   },
   {
-    "id": "mlh_4870513858547535907",
+    "id": "mlh_4009117414156744574",
     "title": "Hack4Her",
     "url": "https://www.hack4her.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hack4Her",
     "platform": "MLH",
@@ -1393,10 +1389,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483059"
+    "fetched_at": "2027-01-02T09:27:49.842237"
   },
   {
-    "id": "mlh_1670709527976014679",
+    "id": "mlh_664473533321764335",
     "title": "MPC Hacks",
     "url": "https://mpchacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=MPC+Hacks",
     "platform": "MLH",
@@ -1419,10 +1415,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483082"
+    "fetched_at": "2027-01-02T09:27:49.842255"
   },
   {
-    "id": "mlh_7128243944118342110",
+    "id": "mlh_4839321206277999382",
     "title": "Quackhacks 3",
     "url": "https://www.quackhacks.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Quackhacks+3",
     "platform": "MLH",
@@ -1445,10 +1441,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483106"
+    "fetched_at": "2027-01-02T09:27:49.842271"
   },
   {
-    "id": "mlh_658476692669916618",
+    "id": "mlh_8147268619456946255",
     "title": "HackHCC",
     "url": "https://hackhcc.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackHCC",
     "platform": "MLH",
@@ -1471,10 +1467,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483128"
+    "fetched_at": "2027-01-02T09:27:49.842286"
   },
   {
-    "id": "mlh_2905810894321182472",
+    "id": "mlh_1959650553510366406",
     "title": "DesignVerse",
     "url": "https://www.designverseucr.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DesignVerse",
     "platform": "MLH",
@@ -1497,10 +1493,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483159"
+    "fetched_at": "2027-01-02T09:27:49.842305"
   },
   {
-    "id": "mlh_4994413107105041619",
+    "id": "mlh_7479949583369118672",
     "title": "KentHackIt",
     "url": "https://www.kenthackit.co.uk/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=KentHackIt",
     "platform": "MLH",
@@ -1523,10 +1519,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483184"
+    "fetched_at": "2027-01-02T09:27:49.842322"
   },
   {
-    "id": "mlh_7868009670328558877",
+    "id": "mlh_4763680975213998838",
     "title": "MasseyHacks",
     "url": "https://masseyhacks.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=MasseyHacks",
     "platform": "MLH",
@@ -1549,10 +1545,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483206"
+    "fetched_at": "2027-01-02T09:27:49.842338"
   },
   {
-    "id": "mlh_7861441171040578343",
+    "id": "mlh_5510206563286708305",
     "title": "INTERHACK BCN",
     "url": "https://www.interhackbcn.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=INTERHACK+BCN",
     "platform": "MLH",
@@ -1575,10 +1571,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483226"
+    "fetched_at": "2027-01-02T09:27:49.842352"
   },
   {
-    "id": "mlh_2295088613496818782",
+    "id": "mlh_3595303671082357831",
     "title": "HackDavis 2026 Hackathon",
     "url": "https://hackdavis.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackDavis+2026+Hackathon",
     "platform": "MLH",
@@ -1601,10 +1597,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483248"
+    "fetched_at": "2027-01-02T09:27:49.842368"
   },
   {
-    "id": "mlh_8022740939913362740",
+    "id": "mlh_6931025527556850741",
     "title": "NMIT Hacks ",
     "url": "https://nmithacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=NMIT+Hacks+",
     "platform": "MLH",
@@ -1627,10 +1623,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483268"
+    "fetched_at": "2027-01-02T09:27:49.842382"
   },
   {
-    "id": "mlh_7745120981704662471",
+    "id": "mlh_350995985952014272",
     "title": "ConHacks 2026",
     "url": "https://conhacks.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=ConHacks+2026",
     "platform": "MLH",
@@ -1653,10 +1649,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483292"
+    "fetched_at": "2027-01-02T09:27:49.842398"
   },
   {
-    "id": "mlh_1366319567094237562",
+    "id": "mlh_3515055752073889474",
     "title": "Hack Arizona ",
     "url": "https://hack.arizona.edu/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hack+Arizona+",
     "platform": "MLH",
@@ -1679,10 +1675,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483313"
+    "fetched_at": "2027-01-02T09:27:49.842412"
   },
   {
-    "id": "mlh_5172108594263524521",
+    "id": "mlh_1031846293000862022",
     "title": "BroncoHacks 2026",
     "url": "https://www.broncohacks.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=BroncoHacks+2026",
     "platform": "MLH",
@@ -1705,10 +1701,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483335"
+    "fetched_at": "2027-01-02T09:27:49.842428"
   },
   {
-    "id": "mlh_7793180783453242597",
+    "id": "mlh_1453559109748639698",
     "title": "KeanUHackThis",
     "url": "https://www.keanuhackthis.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=KeanUHackThis",
     "platform": "MLH",
@@ -1731,10 +1727,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483355"
+    "fetched_at": "2027-01-02T09:27:49.842442"
   },
   {
-    "id": "mlh_8925278450355677799",
+    "id": "mlh_7618760564068849227",
     "title": "Hackabull VII",
     "url": "https://www.hackabull.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hackabull+VII",
     "platform": "MLH",
@@ -1757,10 +1753,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483376"
+    "fetched_at": "2027-01-02T09:27:49.842456"
   },
   {
-    "id": "mlh_824105348394930016",
+    "id": "mlh_6888421166078286539",
     "title": "BearHacks 2026",
     "url": "https://www.bearhacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=BearHacks+2026",
     "platform": "MLH",
@@ -1783,10 +1779,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483397"
+    "fetched_at": "2027-01-02T09:27:49.842470"
   },
   {
-    "id": "mlh_7224456574504671845",
+    "id": "mlh_8188727052061122574",
     "title": "HackUPC",
     "url": "https://hackupc.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackUPC",
     "platform": "MLH",
@@ -1809,10 +1805,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483417"
+    "fetched_at": "2027-01-02T09:27:49.842482"
   },
   {
-    "id": "mlh_3794485150558894811",
+    "id": "mlh_2855798494747808443",
     "title": "Hacktech",
     "url": "https://hack.caltech.edu/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hacktech",
     "platform": "MLH",
@@ -1835,10 +1831,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483437"
+    "fetched_at": "2027-01-02T09:27:49.842496"
   },
   {
-    "id": "mlh_7692507878649210809",
+    "id": "mlh_3271687263206338561",
     "title": "LA Hacks",
     "url": "https://lahacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=LA+Hacks",
     "platform": "MLH",
@@ -1861,10 +1857,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483456"
+    "fetched_at": "2027-01-02T09:27:49.842509"
   },
   {
-    "id": "mlh_1375848532527512332",
+    "id": "mlh_6213667089761250630",
     "title": "OpenStreetMap",
     "url": "https://www.openstreetmap.org/copyright",
     "platform": "MLH",
@@ -1887,10 +1883,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483472"
+    "fetched_at": "2027-01-02T09:27:49.842520"
   },
   {
-    "id": "mlh_2056415731818154647",
+    "id": "mlh_4469657159542579575",
     "title": "LinkedIn",
     "url": "https://www.linkedin.com/company/major-league-hacking/",
     "platform": "MLH",
@@ -1913,10 +1909,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483513"
+    "fetched_at": "2027-01-02T09:27:49.842548"
   },
   {
-    "id": "mlh_3316203680103345501",
+    "id": "mlh_2522907029396593598",
     "title": "TechTogether",
     "url": "https://techtogether.io",
     "platform": "MLH",
@@ -1939,10 +1935,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483530"
+    "fetched_at": "2027-01-02T09:27:49.842560"
   },
   {
-    "id": "mlh_1414169262727245209",
+    "id": "mlh_6195621531391132424",
     "title": "Fellowship FAQ",
     "url": "https://mlh.link/fellowship-faq",
     "platform": "MLH",
@@ -1965,10 +1961,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.483546"
+    "fetched_at": "2027-01-02T09:27:49.842573"
   },
   {
-    "id": "mlh_7358554206608683596",
+    "id": "mlh_1934514113807560621",
     "title": "Br\u00e9beufHx 10.0",
     "url": "https://brebeufhackathon.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Br%C3%A9beufHx+10.0",
     "platform": "MLH",
@@ -1991,10 +1987,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556318"
+    "fetched_at": "2027-01-02T09:27:49.888884"
   },
   {
-    "id": "mlh_1733722954785539880",
+    "id": "mlh_131269500636581218",
     "title": "Hack Canada 2027",
     "url": "https://hackcanada.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hack+Canada+2027",
     "platform": "MLH",
@@ -2017,10 +2013,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556362"
+    "fetched_at": "2027-01-02T09:27:49.888921"
   },
   {
-    "id": "mlh_4142657811725209551",
+    "id": "mlh_5166801729182191020",
     "title": "SheHacks  11",
     "url": "https://www.shehacks.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=SheHacks%2B+11",
     "platform": "MLH",
@@ -2043,10 +2039,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556396"
+    "fetched_at": "2027-01-02T09:27:49.888945"
   },
   {
-    "id": "mlh_2555524666651026217",
+    "id": "mlh_1956724409809275359",
     "title": "DeltaHacks",
     "url": "https://www.deltahacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DeltaHacks",
     "platform": "MLH",
@@ -2069,10 +2065,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556422"
+    "fetched_at": "2027-01-02T09:27:49.888962"
   },
   {
-    "id": "mlh_6448289455961164368",
+    "id": "mlh_6775058292584431183",
     "title": "DeFy'27",
     "url": "https://defy.daocommunity.in/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DeFy%2727",
     "platform": "MLH",
@@ -2095,10 +2091,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556450"
+    "fetched_at": "2027-01-02T09:27:49.888992"
   },
   {
-    "id": "mlh_1091664447691528682",
+    "id": "mlh_6166922931462150236",
     "title": "SB Hacks XIII",
     "url": "https://sbhacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=SB+Hacks+XIII",
     "platform": "MLH",
@@ -2121,10 +2117,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556473"
+    "fetched_at": "2027-01-02T09:27:49.889008"
   },
   {
-    "id": "mlh_8893085806529990604",
+    "id": "mlh_1966174425310256757",
     "title": "Techacks 5.0",
     "url": "https://techacks.tech/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Techacks+5.0",
     "platform": "MLH",
@@ -2147,10 +2143,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556494"
+    "fetched_at": "2027-01-02T09:27:49.889024"
   },
   {
-    "id": "mlh_8755921599367646968",
+    "id": "mlh_3218966353657340546",
     "title": "UofTHacks",
     "url": "https://uofthacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=UofTHacks",
     "platform": "MLH",
@@ -2173,10 +2169,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556515"
+    "fetched_at": "2027-01-02T09:27:49.889038"
   },
   {
-    "id": "mlh_539631841518520594",
+    "id": "mlh_55928298477586475",
     "title": "uOttaHack 9",
     "url": "https://2027.uottahack.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=uOttaHack+9",
     "platform": "MLH",
@@ -2199,10 +2195,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556536"
+    "fetched_at": "2027-01-02T09:27:49.889053"
   },
   {
-    "id": "mlh_5297886158228172602",
+    "id": "mlh_6001007538496830690",
     "title": "Cruzhacks",
     "url": "https://cruzhacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Cruzhacks",
     "platform": "MLH",
@@ -2225,10 +2221,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556557"
+    "fetched_at": "2027-01-02T09:27:49.889067"
   },
   {
-    "id": "mlh_6941018019613030266",
+    "id": "mlh_1968183237586408331",
     "title": "DragonHacks",
     "url": "https://dragonhacks.xyz/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DragonHacks",
     "platform": "MLH",
@@ -2251,10 +2247,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556578"
+    "fetched_at": "2027-01-02T09:27:49.889082"
   },
   {
-    "id": "mlh_8471986977239841173",
+    "id": "mlh_6836844840259235105",
     "title": "DataHacks",
     "url": "https://datahacks.ds3ucsd.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=DataHacks",
     "platform": "MLH",
@@ -2277,10 +2273,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556600"
+    "fetched_at": "2027-01-02T09:27:49.889097"
   },
   {
-    "id": "mlh_8911814389496309290",
+    "id": "mlh_2504093186575162922",
     "title": "McHacks 14",
     "url": "https://mchacks.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=McHacks+14",
     "platform": "MLH",
@@ -2303,10 +2299,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556621"
+    "fetched_at": "2027-01-02T09:27:49.889111"
   },
   {
-    "id": "mlh_6157326572135834371",
+    "id": "mlh_5122140065158914162",
     "title": "nwHacks",
     "url": "https://nwhacks.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=nwHacks",
     "platform": "MLH",
@@ -2329,10 +2325,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556641"
+    "fetched_at": "2027-01-02T09:27:49.889124"
   },
   {
-    "id": "mlh_2062419092892837029",
+    "id": "mlh_2389724629764703665",
     "title": "QWER Hacks",
     "url": "https://www.qwerhacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=QWER+Hacks",
     "platform": "MLH",
@@ -2355,10 +2351,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556662"
+    "fetched_at": "2027-01-02T09:27:49.889139"
   },
   {
-    "id": "mlh_3190314405452978510",
+    "id": "mlh_7086815337068122542",
     "title": "HackBI X",
     "url": "https://hackbi.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackBI+X",
     "platform": "MLH",
@@ -2381,10 +2377,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556683"
+    "fetched_at": "2027-01-02T09:27:49.889154"
   },
   {
-    "id": "mlh_7189920248237541408",
+    "id": "mlh_5236420383193265170",
     "title": "LNMHacks 9.0",
     "url": "https://lnmhacks.live/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=LNMHacks+9.0",
     "platform": "MLH",
@@ -2407,10 +2403,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556703"
+    "fetched_at": "2027-01-02T09:27:49.889169"
   },
   {
-    "id": "mlh_1791713562396032328",
+    "id": "mlh_547478754949798524",
     "title": "Hoya Hacks",
     "url": "https://www.hoyahacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Hoya+Hacks",
     "platform": "MLH",
@@ -2433,10 +2429,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556722"
+    "fetched_at": "2027-01-02T09:27:49.889183"
   },
   {
-    "id": "mlh_8149882106214113628",
+    "id": "mlh_4441731652985372482",
     "title": "Boilermake XIV",
     "url": "https://boilermake.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Boilermake+XIV",
     "platform": "MLH",
@@ -2459,10 +2455,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556744"
+    "fetched_at": "2027-01-02T09:27:49.889197"
   },
   {
-    "id": "mlh_1657339748170379622",
+    "id": "mlh_2434989707013889622",
     "title": "TechNova",
     "url": "https://itstechnova.org/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=TechNova",
     "platform": "MLH",
@@ -2485,10 +2481,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556764"
+    "fetched_at": "2027-01-02T09:27:49.889211"
   },
   {
-    "id": "mlh_4117384082099654989",
+    "id": "mlh_4750419582813763794",
     "title": "Innerve 11.0",
     "url": "https://www.innerve.tech/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=Innerve+11.0",
     "platform": "MLH",
@@ -2511,10 +2507,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556784"
+    "fetched_at": "2027-01-02T09:27:49.889225"
   },
   {
-    "id": "mlh_5676577706901265",
+    "id": "mlh_5789358562051543838",
     "title": "ElleHacks",
     "url": "https://ellehacks.com/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=ElleHacks",
     "platform": "MLH",
@@ -2537,10 +2533,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556804"
+    "fetched_at": "2027-01-02T09:27:49.889240"
   },
   {
-    "id": "mlh_2138996479260087222",
+    "id": "mlh_3015800229763450342",
     "title": "QHacks",
     "url": "https://qhacks.io/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=QHacks",
     "platform": "MLH",
@@ -2563,10 +2559,10 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556824"
+    "fetched_at": "2027-01-02T09:27:49.889255"
   },
   {
-    "id": "mlh_2157065441507343417",
+    "id": "mlh_180033843543004413",
     "title": "HackHive",
     "url": "https://www.hackhive.ca/?utm_source=mlh&utm_medium=referral&utm_campaign=events&utm_content=HackHive",
     "platform": "MLH",
@@ -2589,142 +2585,32 @@
     ],
     "thumbnail": "https://static.mlh.io/brand-assets/logo/official/mlh-logo-color.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:28.556844"
+    "fetched_at": "2027-01-02T09:27:49.889269"
   },
   {
-    "id": "he_373419400471210308",
-    "title": "ContextCon: Remember Everything",
-    "url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
-    "platform": "HackerEarth",
-    "description": "\n\n\n\u00a0\n\u00a0\n\n\u00a0\nMeko solves the three problems that hold agentic apps back: the retrieval quality paradox ..",
+    "id": "devfolio_coderave-2",
+    "title": "CODERAVE 2.0",
+    "url": "https://devfolio.co/hackathons/coderave-2",
+    "platform": "Devfolio",
+    "description": "Explore and build at CODERAVE 2.0 on Devfolio.",
     "is_india": true,
-    "is_online": true,
-    "city": "Online (Virtual)",
-    "start_date": "2026-11-07 13:30:00+00:00",
-    "end_date": "2027-01-17 17:30:00+00:00",
+    "is_online": false,
+    "city": "Other India",
+    "start_date": "2027-01-01T06:30:00.000Z",
+    "end_date": "2027-01-02T18:30:00.000Z",
     "deadline": null,
-    "prize_pool": "Cash Prizes & Hiring",
+    "prize_pool": "Prizes & Swag",
     "prize_usd_approx": 0.0,
-    "category": "AI & ML",
-    "location": "Online",
+    "category": "Open Innovation",
+    "location": "India (In-Person/Hybrid)",
     "tags": [
-      "HackerEarth",
-      "Monthly Challenges",
-      "Developer",
-      "Online",
+      "Devfolio",
+      "Tech",
       "India"
     ],
-    "thumbnail": "https://media.hackerearth.com/media/hackathon/contextcon-remember-everything/images/9a387481da-contextcon_3_1.jpg",
-    "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:29.221010"
-  },
-  {
-    "id": "he_1117183393234462735",
-    "title": "FORGE 2027",
-    "url": "https://www.hackerearth.com/challenges/hackathon/forge-2027/",
-    "platform": "HackerEarth",
-    "description": "\n\u00a0\n\n\u00a0\n\u00a0\n\n\u00a0\n\u00a0\n\u00a0\nUnlike conventional hackathons that focus primarily on building a working prototype, ..",
-    "is_india": true,
-    "is_online": true,
-    "city": "Online (Virtual)",
-    "start_date": "2026-12-16 12:30:00+00:00",
-    "end_date": "2027-02-14 18:29:00+00:00",
-    "deadline": null,
-    "prize_pool": "Cash Prizes & Hiring",
-    "prize_usd_approx": 0.0,
-    "category": "Gaming & AR/VR",
-    "location": "Online",
-    "tags": [
-      "HackerEarth",
-      "Monthly Challenges",
-      "Developer",
-      "Online",
-      "India"
-    ],
-    "thumbnail": "https://media.hackerearth.com/media/hackathon/forge-2027/images/a51f937cfd-FORGE_2027_Listing_1200x720_1_1_optimized_150.png",
-    "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:29.221029"
-  },
-  {
-    "id": "he_2388315223661007591",
-    "title": "Full Stack Developer Specialist \u2013 Applied AI and Engineering",
-    "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/",
-    "platform": "HackerEarth",
-    "description": "\n\n",
-    "is_india": true,
-    "is_online": true,
-    "city": "Online (Virtual)",
-    "start_date": "2026-12-23 17:30:00+00:00",
-    "end_date": "2027-01-24 18:29:00+00:00",
-    "deadline": null,
-    "prize_pool": "Cash Prizes & Hiring",
-    "prize_usd_approx": 0.0,
-    "category": "AI & ML",
-    "location": "Online",
-    "tags": [
-      "HackerEarth",
-      "Monthly Challenges",
-      "Developer",
-      "Online",
-      "India"
-    ],
-    "thumbnail": "https://media.hackerearth.com/media/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/images/705b817dfa-GOC-CodeQuest-Listing_v2.jpg",
-    "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:29.221036"
-  },
-  {
-    "id": "he_83856839579983558",
-    "title": "Developer Specialist (Front-End)",
-    "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/",
-    "platform": "HackerEarth",
-    "description": "\n\n",
-    "is_india": true,
-    "is_online": true,
-    "city": "Online (Virtual)",
-    "start_date": "2026-12-23 17:30:00+00:00",
-    "end_date": "2027-01-24 18:29:00+00:00",
-    "deadline": null,
-    "prize_pool": "Cash Prizes & Hiring",
-    "prize_usd_approx": 0.0,
-    "category": "Gaming & AR/VR",
-    "location": "Online",
-    "tags": [
-      "HackerEarth",
-      "Monthly Challenges",
-      "Developer",
-      "Online",
-      "India"
-    ],
-    "thumbnail": "https://media.hackerearth.com/media/hackathon/google-operations-center-codequest-front-end-developer-specialist/images/e5580eccfb-GOC-CodeQuest-Front-End-Listing_v3.jpg",
-    "status": "Ongoing",
-    "fetched_at": "2027-01-01T10:00:29.221043"
-  },
-  {
-    "id": "he_1506496664469607795",
-    "title": "Tata InnFuze 2027",
-    "url": "https://www.hackerearth.com/challenges/hackathon/tata-innfuze-2027/",
-    "platform": "HackerEarth",
-    "description": "\nPlease use your institute/college email ID to register.\n\n\u00a0\n\n\n\n\n\n\n\n\n\n\nEligible Email Domains\nRegistr..",
-    "is_india": true,
-    "is_online": true,
-    "city": "Online (Virtual)",
-    "start_date": "2027-01-04 07:30:00+00:00",
-    "end_date": "2027-01-31 18:29:00+00:00",
-    "deadline": null,
-    "prize_pool": "Cash Prizes & Hiring",
-    "prize_usd_approx": 0.0,
-    "category": "AI & ML",
-    "location": "Online",
-    "tags": [
-      "HackerEarth",
-      "Monthly Challenges",
-      "Developer",
-      "Online",
-      "India"
-    ],
-    "thumbnail": "https://media.hackerearth.com/media/hackathon/tata-innfuze-2027/images/1403692d05-Tata_InnFuze_Logo_on_White.jpg",
+    "thumbnail": "https://assets.devfolio.co/hackathons/c3799771d6044d5dab5b1166ed242bc7/assets/logo/330.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.221048"
+    "fetched_at": "2027-01-02T09:27:50.633204"
   },
   {
     "id": "devfolio_hack-1736",
@@ -2749,7 +2635,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/1c56ad13b8b0467ca2c3772566a0fdd2/assets/logo/414.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364561"
+    "fetched_at": "2027-01-02T09:27:50.633212"
   },
   {
     "id": "devfolio_startup-sengal-2026",
@@ -2774,7 +2660,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/8d5ed778177a4fd2b160cdb5000be4e7/assets/logo/47.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364572"
+    "fetched_at": "2027-01-02T09:27:50.633219"
   },
   {
     "id": "devfolio_incursion-of-coders-hackathon-hour",
@@ -2799,7 +2685,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/1c1045df942041638d26d3715c160fca/assets/logo/30.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364582"
+    "fetched_at": "2027-01-02T09:27:50.633227"
   },
   {
     "id": "devfolio_skyvex",
@@ -2825,7 +2711,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/752b3f24fe6c47f495239a08416262f7/assets/logo/683.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364591"
+    "fetched_at": "2027-01-02T09:27:50.633234"
   },
   {
     "id": "devfolio_woc6",
@@ -2850,7 +2736,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/fd0e448aac74401697c00e7e41745383/assets/logo/489.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364599"
+    "fetched_at": "2027-01-02T09:27:50.633240"
   },
   {
     "id": "devfolio_peakhacks-2027",
@@ -2875,7 +2761,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/7dbe2cf6af89408895023a0379400089/assets/logo/777.jpeg",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364607"
+    "fetched_at": "2027-01-02T09:27:50.633252"
   },
   {
     "id": "devfolio_makeathon-9",
@@ -2900,32 +2786,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/4a726052359d4ba8af95d60e9dc253cf/assets/logo/895.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364621"
-  },
-  {
-    "id": "devfolio_coderave-2",
-    "title": "CODERAVE 2.0",
-    "url": "https://devfolio.co/hackathons/coderave-2",
-    "platform": "Devfolio",
-    "description": "Explore and build at CODERAVE 2.0 on Devfolio.",
-    "is_india": true,
-    "is_online": false,
-    "city": "Other India",
-    "start_date": "2027-01-01T06:30:00.000Z",
-    "end_date": "2027-01-15T18:29:00.000Z",
-    "deadline": null,
-    "prize_pool": "Prizes & Swag",
-    "prize_usd_approx": 0.0,
-    "category": "Open Innovation",
-    "location": "India (In-Person/Hybrid)",
-    "tags": [
-      "Devfolio",
-      "Tech",
-      "India"
-    ],
-    "thumbnail": "https://assets.devfolio.co/hackathons/c3799771d6044d5dab5b1166ed242bc7/assets/logo/330.png",
-    "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364629"
+    "fetched_at": "2027-01-02T09:27:50.633259"
   },
   {
     "id": "devfolio_doubleslash5",
@@ -2950,7 +2811,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/95bf7c6d28f04200b4891984b304bb1a/assets/logo/104.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364637"
+    "fetched_at": "2027-01-02T09:27:50.633266"
   },
   {
     "id": "devfolio_devnexus-3",
@@ -2975,7 +2836,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/dbea472849f54f6dba58d9495e94e8be/assets/logo/298.jpeg",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364645"
+    "fetched_at": "2027-01-02T09:27:50.633273"
   },
   {
     "id": "devfolio_minefesto2k27",
@@ -3000,7 +2861,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/33792c942aea4a4eac92e3cbdcba6c5b/assets/logo/978.jpeg",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364651"
+    "fetched_at": "2027-01-02T09:27:50.633279"
   },
   {
     "id": "devfolio_convergence2027",
@@ -3025,7 +2886,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/2ffe46ed620f46e88380ade076a25d9e/assets/logo/37.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364659"
+    "fetched_at": "2027-01-02T09:27:50.633285"
   },
   {
     "id": "devfolio_electrothon-9",
@@ -3050,7 +2911,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/7b8df803f0b1430db71fdfad48ee96d7/assets/logo/152.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364666"
+    "fetched_at": "2027-01-02T09:27:50.633291"
   },
   {
     "id": "devfolio_uec-buildfest",
@@ -3076,7 +2937,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/342ebbc273ba4402bc850ea0f66042f5/assets/logo/963.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364673"
+    "fetched_at": "2027-01-02T09:27:50.633297"
   },
   {
     "id": "devfolio_hacktu-8",
@@ -3101,7 +2962,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/f7babc21a0554c1883c9aed5f810a5e4/assets/logo/875.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364681"
+    "fetched_at": "2027-01-02T09:27:50.633303"
   },
   {
     "id": "devfolio_hackjnu5",
@@ -3126,7 +2987,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/216106bd7540402f92e002a59f2f9416/assets/logo/890.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364688"
+    "fetched_at": "2027-01-02T09:27:50.633309"
   },
   {
     "id": "devfolio_hack2027",
@@ -3151,7 +3012,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/cd4f5f7185d34287a43a12910978e19d/assets/logo/919.jpeg",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364695"
+    "fetched_at": "2027-01-02T09:27:50.633315"
   },
   {
     "id": "devfolio_astrathon",
@@ -3176,7 +3037,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/263e42ae62e2417d9d14a6d8aab21328/assets/logo/664.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364702"
+    "fetched_at": "2027-01-02T09:27:50.633321"
   },
   {
     "id": "devfolio_day-zero27",
@@ -3201,7 +3062,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/a5b5ada4c27f492d8f8af31a17ba2467/assets/logo/930.jpeg",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364709"
+    "fetched_at": "2027-01-02T09:27:50.633326"
   },
   {
     "id": "devfolio_curex-2k27",
@@ -3227,7 +3088,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/e918b5a561cb49d6a088e718a2a87191/assets/logo/950.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364717"
+    "fetched_at": "2027-01-02T09:27:50.633332"
   },
   {
     "id": "devfolio_hack-with-gdg-s4",
@@ -3252,7 +3113,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/c163f2c5e7bb4c7bb7acbdb3c572bfa3/assets/logo/25.jpeg",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364724"
+    "fetched_at": "2027-01-02T09:27:50.633337"
   },
   {
     "id": "devfolio_flat-hack",
@@ -3277,7 +3138,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/8d31289a000a49e6a0e1377faeddfc2b/assets/logo/730.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364731"
+    "fetched_at": "2027-01-02T09:27:50.633343"
   },
   {
     "id": "devfolio_hackcelerate27",
@@ -3302,7 +3163,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/755318e2e7fd456695cf8fc509faa51e/assets/logo/338.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364738"
+    "fetched_at": "2027-01-02T09:27:50.633348"
   },
   {
     "id": "devfolio_duhacks6",
@@ -3327,7 +3188,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/6a93e677694341d3a3c7b726691605d4/assets/logo/807.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364746"
+    "fetched_at": "2027-01-02T09:27:50.633354"
   },
   {
     "id": "devfolio_reckon8",
@@ -3352,7 +3213,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/fd716c3030844c639da3b0066e720061/assets/logo/323.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364754"
+    "fetched_at": "2027-01-02T09:27:50.633359"
   },
   {
     "id": "devfolio_hackpulse-the-heist",
@@ -3377,7 +3238,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/c0e915a459f9408f872fa193986c5067/assets/logo/199.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364761"
+    "fetched_at": "2027-01-02T09:27:50.633365"
   },
   {
     "id": "devfolio_diversion2k27",
@@ -3402,7 +3263,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/8cf5de84ec814a8daf7f6c4caf538045/assets/logo/202.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364769"
+    "fetched_at": "2027-01-02T09:27:50.633371"
   },
   {
     "id": "devfolio_binary-v3",
@@ -3427,7 +3288,7 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/30577a021ced4febb8017246cb48b97c/assets/logo/35.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364776"
+    "fetched_at": "2027-01-02T09:27:50.633377"
   },
   {
     "id": "devfolio_medtech-innovators-challenge",
@@ -3453,6 +3314,141 @@
     ],
     "thumbnail": "https://assets.devfolio.co/hackathons/77e6c4f6d9d54ce6beb8da79fd86f784/assets/logo/772.png",
     "status": "Upcoming",
-    "fetched_at": "2027-01-01T10:00:29.364785"
+    "fetched_at": "2027-01-02T09:27:50.633383"
+  },
+  {
+    "id": "he_1427340408075934273",
+    "title": "ContextCon: Remember Everything",
+    "url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
+    "platform": "HackerEarth",
+    "description": "\n\n\n\u00a0\n\u00a0\n\n\u00a0\nMeko solves the three problems that hold agentic apps back: the retrieval quality paradox ..",
+    "is_india": true,
+    "is_online": true,
+    "city": "Online (Virtual)",
+    "start_date": "2026-11-07 13:30:00+00:00",
+    "end_date": "2027-01-17 17:30:00+00:00",
+    "deadline": null,
+    "prize_pool": "Cash Prizes & Hiring",
+    "prize_usd_approx": 0.0,
+    "category": "AI & ML",
+    "location": "Online",
+    "tags": [
+      "HackerEarth",
+      "Monthly Challenges",
+      "Developer",
+      "Online",
+      "India"
+    ],
+    "thumbnail": "https://media.hackerearth.com/media/hackathon/contextcon-remember-everything/images/9a387481da-contextcon_3_1.jpg",
+    "status": "Ongoing",
+    "fetched_at": "2027-01-02T09:27:50.638490"
+  },
+  {
+    "id": "he_270787450854705956",
+    "title": "FORGE 2027",
+    "url": "https://www.hackerearth.com/challenges/hackathon/forge-2027/",
+    "platform": "HackerEarth",
+    "description": "\n\u00a0\n\n\u00a0\n\u00a0\n\n\u00a0\n\u00a0\n\u00a0\nUnlike conventional hackathons that focus primarily on building a working prototype, ..",
+    "is_india": true,
+    "is_online": true,
+    "city": "Online (Virtual)",
+    "start_date": "2026-12-16 12:30:00+00:00",
+    "end_date": "2027-02-14 18:29:00+00:00",
+    "deadline": null,
+    "prize_pool": "Cash Prizes & Hiring",
+    "prize_usd_approx": 0.0,
+    "category": "Gaming & AR/VR",
+    "location": "Online",
+    "tags": [
+      "HackerEarth",
+      "Monthly Challenges",
+      "Developer",
+      "Online",
+      "India"
+    ],
+    "thumbnail": "https://media.hackerearth.com/media/hackathon/forge-2027/images/a51f937cfd-FORGE_2027_Listing_1200x720_1_1_optimized_150.png",
+    "status": "Ongoing",
+    "fetched_at": "2027-01-02T09:27:50.638503"
+  },
+  {
+    "id": "he_6857154126498208431",
+    "title": "Full Stack Developer Specialist \u2013 Applied AI and Engineering",
+    "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/",
+    "platform": "HackerEarth",
+    "description": "\n\n",
+    "is_india": true,
+    "is_online": true,
+    "city": "Online (Virtual)",
+    "start_date": "2026-12-23 17:30:00+00:00",
+    "end_date": "2027-01-24 18:29:00+00:00",
+    "deadline": null,
+    "prize_pool": "Cash Prizes & Hiring",
+    "prize_usd_approx": 0.0,
+    "category": "AI & ML",
+    "location": "Online",
+    "tags": [
+      "HackerEarth",
+      "Monthly Challenges",
+      "Developer",
+      "Online",
+      "India"
+    ],
+    "thumbnail": "https://media.hackerearth.com/media/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/images/705b817dfa-GOC-CodeQuest-Listing_v2.jpg",
+    "status": "Ongoing",
+    "fetched_at": "2027-01-02T09:27:50.638509"
+  },
+  {
+    "id": "he_4793878600437209627",
+    "title": "Developer Specialist (Front-End)",
+    "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/",
+    "platform": "HackerEarth",
+    "description": "\n\n",
+    "is_india": true,
+    "is_online": true,
+    "city": "Online (Virtual)",
+    "start_date": "2026-12-23 17:30:00+00:00",
+    "end_date": "2027-01-24 18:29:00+00:00",
+    "deadline": null,
+    "prize_pool": "Cash Prizes & Hiring",
+    "prize_usd_approx": 0.0,
+    "category": "Gaming & AR/VR",
+    "location": "Online",
+    "tags": [
+      "HackerEarth",
+      "Monthly Challenges",
+      "Developer",
+      "Online",
+      "India"
+    ],
+    "thumbnail": "https://media.hackerearth.com/media/hackathon/google-operations-center-codequest-front-end-developer-specialist/images/e5580eccfb-GOC-CodeQuest-Front-End-Listing_v3.jpg",
+    "status": "Ongoing",
+    "fetched_at": "2027-01-02T09:27:50.638514"
+  },
+  {
+    "id": "he_861613793370161058",
+    "title": "Tata InnFuze 2027",
+    "url": "https://www.hackerearth.com/challenges/hackathon/tata-innfuze-2027/",
+    "platform": "HackerEarth",
+    "description": "\nPlease use your institute/college email ID to register.\n\n\u00a0\n\n\n\n\n\n\n\n\n\n\nEligible Email Domains\nRegistr..",
+    "is_india": true,
+    "is_online": true,
+    "city": "Online (Virtual)",
+    "start_date": "2027-01-04 07:30:00+00:00",
+    "end_date": "2027-01-31 18:29:00+00:00",
+    "deadline": null,
+    "prize_pool": "Cash Prizes & Hiring",
+    "prize_usd_approx": 0.0,
+    "category": "AI & ML",
+    "location": "Online",
+    "tags": [
+      "HackerEarth",
+      "Monthly Challenges",
+      "Developer",
+      "Online",
+      "India"
+    ],
+    "thumbnail": "https://media.hackerearth.com/media/hackathon/tata-innfuze-2027/images/1403692d05-Tata_InnFuze_Logo_on_White.jpg",
+    "status": "Upcoming",
+    "fetched_at": "2027-01-02T09:27:50.638519"
   }
 ]
